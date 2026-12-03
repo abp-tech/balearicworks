@@ -3,7 +3,8 @@
  *
  * - Sin JavaScript el formulario sigue funcionando: se envía directamente a Web3Forms.
  * - Con JavaScript: validación en español, comprobación anti-spam y envío sin recargar.
- * - hCaptcha (script de Web3Forms) solo se carga cuando la persona empieza a usar el formulario.
+ * - Antispam sin captcha: dos campos trampa ocultos (botcheck y sitio_web), trampa de tiempo (3 s)
+ *   y límite de enlaces en el mensaje. No se carga ningún servicio de terceros.
  */
 (function () {
   'use strict';
@@ -14,22 +15,8 @@
   var estado = document.getElementById('formulario-estado');
   var boton = form.querySelector('button[type="submit"]');
   var cargadaEn = Date.now();
-  var captchaCargado = false;
 
   form.noValidate = true;
-
-  /* ---------- hCaptcha bajo demanda ---------- */
-  function cargarCaptcha() {
-    if (captchaCargado) { return; }
-    captchaCargado = true;
-    var s = document.createElement('script');
-    s.src = 'https://web3forms.com/client/script.js';
-    s.async = true;
-    s.defer = true;
-    document.body.appendChild(s);
-  }
-  form.addEventListener('focusin', cargarCaptcha, { once: true });
-  form.addEventListener('pointerdown', cargarCaptcha, { once: true });
 
   /* ---------- Mensajes ---------- */
   function mostrar(texto, esError, html) {
@@ -82,14 +69,6 @@
       mensaje = 'Para enviar la solicitud debes aceptar la política de privacidad.';
     }
 
-    if (!primerError) {
-      var token = form.querySelector('textarea[name="h-captcha-response"]');
-      if (!token || !token.value) {
-        primerError = form.querySelector('.h-captcha');
-        mensaje = 'Marca la casilla de verificación («No soy un robot») antes de enviar.';
-      }
-    }
-
     if (primerError) {
       mostrar(mensaje, true);
       if (primerError.focus && primerError.tagName) {
@@ -120,8 +99,9 @@
     e.preventDefault();
     if (!validar()) { return; }
 
-    // Trampa 1: el campo oculto solo lo marca un robot. Se simula éxito sin enviar nada.
-    if (form.elements.botcheck && form.elements.botcheck.checked) { confirmar(); return; }
+    // Trampa 1: los campos ocultos solo los rellena un robot. Se simula éxito sin enviar nada.
+    if ((form.elements.botcheck && form.elements.botcheck.checked) ||
+        (form.elements.sitio_web && form.elements.sitio_web.value)) { confirmar(); return; }
 
     // Trampa 2: envío antes de 3 s desde la carga. Una persona real vuelve a pulsar y no pierde nada.
     if ((Date.now() - cargadaEn) < 3000) {
@@ -135,7 +115,7 @@
       form.elements.nombre.value.trim() + ' ' + form.elements.apellidos.value.trim();
 
     var datos = {};
-    new FormData(form).forEach(function (v, k) { if (k !== 'botcheck') { datos[k] = v; } });
+    new FormData(form).forEach(function (v, k) { if (k !== 'botcheck' && k !== 'sitio_web') { datos[k] = v; } });
 
     form.classList.add('is-enviando');
     boton.disabled = true;
@@ -164,9 +144,6 @@
         (limite ? 'Hay demasiadas solicitudes en este momento. ' : 'No hemos podido enviar la solicitud. ') +
         'Inténtalo de nuevo en unos minutos o escríbenos por <a href="https://wa.me/34621210483" target="_blank" rel="noopener">WhatsApp</a> o llama al <a href="tel:+34621210483">+34 621 210 483</a>.',
         true, true);
-      if (window.hcaptcha && typeof window.hcaptcha.reset === 'function') {
-        try { window.hcaptcha.reset(); } catch (e) { /* sin captcha */ }
-      }
     });
   });
 })();
