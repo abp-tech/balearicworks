@@ -439,4 +439,3 @@ a:focus-visible {
 .formulario__gracias { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 16px; padding-block: 24px; }
 .formulario__gracias h3 { margin: 0; font-size: 28px; line-height: 1.2; font-weight: 400; color: var(--bw-navy); }
 .formulario__gracias p { margin: 0; max-width: 52ch; }
-.h-captcha { min-height: 0; }
