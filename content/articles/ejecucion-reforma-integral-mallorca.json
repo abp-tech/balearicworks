@@ -5,17 +5,73 @@
   "description": "Equipo propio, coordinación de gremios y revisión de acabados: qué conviene definir para ejecutar una reforma integral de vivienda en Mallorca.",
   "category": "Reformas integrales",
   "summary": "Del proyecto a los acabados: qué hay que coordinar antes y durante la reforma de una vivienda o villa.",
-  "author": {"name": "Balearic Works", "url": "https://balearicworks.es/"},
+  "author": {
+    "name": "Balearic Works",
+    "url": "https://balearicworks.es/"
+  },
   "datePublished": null,
   "dateModified": null,
   "service": "reformas",
   "reviewed": false,
   "sources": [],
   "sections": [
-    {"id": "antes-de-empezar", "title": "Antes de empezar: proyecto, alcance y decisiones", "paragraphs": ["Ejecutar una reforma integral requiere convertir el proyecto en una secuencia de trabajos coordinados. Antes de empezar conviene definir qué se va a intervenir, qué documentación está disponible y quién resolverá las decisiones durante la obra.", "En una vivienda o villa en Mallorca, la ubicación, los accesos y el uso del inmueble son datos que interesa compartir desde la primera conversación. Si es una segunda residencia, también conviene acordar quién será el interlocutor cuando el propietario no esté en la isla.", "El arquitecto o interiorista define el proyecto. La empresa que ejecuta los trabajos necesita conocerlo y revisar su alcance para preparar la valoración. Las fotografías pueden aportar contexto, pero no sustituyen por sí solas la documentación ni la visita al inmueble."]},
-    {"id": "equipo-y-gremios", "title": "Equipo propio y colaboradores: quién hace cada trabajo", "paragraphs": ["Una reforma reúne trabajos que dependen unos de otros. Antes de cerrar una pared o terminar un revestimiento, por ejemplo, deben haberse coordinado las intervenciones que afecten a esa zona.", "En Balearic Works, el personal propio se ocupa de la albañilería, la pintura y los acabados. Para electricidad, fontanería y carpintería contamos con colaboradores de confianza. Explicar esta organización permite saber quién ejecuta cada parte y cómo se coordinan los distintos oficios.", "El alcance concreto se acuerda para cada encargo. No todos los presupuestos incluyen los mismos trabajos, materiales o medios auxiliares; conviene dejar esas partidas y sus exclusiones por escrito."]},
-    {"id": "coordinacion", "title": "Coordinar la ejecución y consultar los imprevistos", "paragraphs": ["La planificación debe relacionar los oficios, el acceso a la vivienda y la disponibilidad de materiales. También debe identificar qué decisiones del proyecto están cerradas y cuáles necesitan confirmación antes de ejecutar una partida.", "Durante la obra trabajamos en contacto con el responsable designado. Si aparece un imprevisto, consultamos las decisiones antes de continuar el trabajo afectado. Es útil documentar lo observado, la alternativa planteada y cualquier cambio que afecte al alcance, al coste o al calendario.", "Cuando el propietario está fuera de Mallorca, acordar cómo se compartirán fotografías, vídeos y consultas ayuda a mantener el seguimiento. La frecuencia y el canal de comunicación deben concretarse para ese proyecto."]},
-    {"id": "acabados", "title": "Revisar los acabados y los trabajos pendientes", "paragraphs": ["La ejecución también comprende los detalles: encuentros entre materiales, remates de pintura y carpintería y revisión de los trabajos realizados. Conviene reservar una revisión final y dejar identificados los puntos pendientes.", "En esa revisión interesa contrastar el resultado con el alcance acordado y reunir la documentación de los elementos instalados que corresponda. Así, la entrega deja una referencia útil para el uso y el mantenimiento posterior de la vivienda."]},
-    {"id": "preparar-consulta", "title": "Qué preparar para consultar tu reforma", "paragraphs": ["Para una primera valoración, reúne el municipio, el tipo de inmueble, una descripción de lo que quieres ejecutar y el proyecto, si ya lo tienes. Indica también si la vivienda estará ocupada y si existe un plazo previsto.", "Balearic Works aporta ejecución, medios y coordinación según el proyecto del arquitecto o interiorista. El siguiente paso es revisar la información y concretar qué necesita tu inmueble antes de plantear un presupuesto."], "showServiceLink": true}
-  ]
+    {
+      "id": "antes-de-empezar",
+      "title": "Antes de empezar: proyecto, alcance y decisiones",
+      "paragraphs": [
+        "Ejecutar una reforma integral requiere convertir el proyecto en una secuencia de trabajos coordinados. Antes de empezar conviene definir qué se va a intervenir, qué documentación está disponible y quién resolverá las decisiones durante la obra.",
+        "En una vivienda o villa en Mallorca, la ubicación, los accesos y el uso del inmueble son datos que interesa compartir desde la primera conversación. Si es una segunda residencia, también conviene acordar quién será el interlocutor cuando el propietario no esté en la isla.",
+        "El arquitecto o interiorista define el proyecto. La empresa que ejecuta los trabajos necesita conocerlo y revisar su alcance para preparar la valoración. Las fotografías pueden aportar contexto, pero no sustituyen por sí solas la documentación ni la visita al inmueble."
+      ]
+    },
+    {
+      "id": "equipo-y-gremios",
+      "title": "Equipo propio y colaboradores: quién hace cada trabajo",
+      "paragraphs": [
+        "Una reforma reúne trabajos que dependen unos de otros. Antes de cerrar una pared o terminar un revestimiento, por ejemplo, deben haberse coordinado las intervenciones que afecten a esa zona.",
+        "En Balearic Works, el personal propio se ocupa de la albañilería, la pintura y los acabados. Para electricidad, fontanería y carpintería contamos con colaboradores de confianza. Explicar esta organización permite saber quién ejecuta cada parte y cómo se coordinan los distintos oficios.",
+        "El alcance concreto se acuerda para cada encargo. No todos los presupuestos incluyen los mismos trabajos, materiales o medios auxiliares; conviene dejar esas partidas y sus exclusiones por escrito."
+      ]
+    },
+    {
+      "id": "coordinacion",
+      "title": "Coordinar la ejecución y consultar los imprevistos",
+      "paragraphs": [
+        "La planificación debe relacionar los oficios, el acceso a la vivienda y la disponibilidad de materiales. También debe identificar qué decisiones del proyecto están cerradas y cuáles necesitan confirmación antes de ejecutar una partida.",
+        "Durante la obra trabajamos en contacto con el responsable designado. Si aparece un imprevisto, consultamos las decisiones antes de continuar el trabajo afectado. Es útil documentar lo observado, la alternativa planteada y cualquier cambio que afecte al alcance, al coste o al calendario.",
+        "Cuando el propietario está fuera de Mallorca, acordar cómo se compartirán fotografías, vídeos y consultas ayuda a mantener el seguimiento. La frecuencia y el canal de comunicación deben concretarse para ese proyecto."
+      ]
+    },
+    {
+      "id": "acabados",
+      "title": "Revisar los acabados y los trabajos pendientes",
+      "paragraphs": [
+        "La ejecución también comprende los detalles: encuentros entre materiales, remates de pintura y carpintería y revisión de los trabajos realizados. Conviene reservar una revisión final y dejar identificados los puntos pendientes.",
+        "En esa revisión interesa contrastar el resultado con el alcance acordado y reunir la documentación de los elementos instalados que corresponda. Así, la entrega deja una referencia útil para el uso y el mantenimiento posterior de la vivienda."
+      ]
+    },
+    {
+      "id": "preparar-consulta",
+      "title": "Qué preparar para consultar tu reforma",
+      "paragraphs": [
+        "Para una primera valoración, reúne el municipio, el tipo de inmueble, una descripción de lo que quieres ejecutar y el proyecto, si ya lo tienes. Indica también si la vivienda estará ocupada y si existe un plazo previsto.",
+        "Balearic Works aporta ejecución, medios y coordinación según el proyecto del arquitecto o interiorista. El siguiente paso es revisar la información y concretar qué necesita tu inmueble antes de plantear un presupuesto."
+      ],
+      "showServiceLink": true
+    }
+  ],
+  "image": {
+    "variants": [
+      {
+        "src": "/assets/articulos/coordinacion-gremios-1080.webp",
+        "width": 1080,
+        "height": 675,
+        "bytes": 5122
+      }
+    ],
+    "alt": "Esquema de Balearic Works coordinando a sus colaboradores de electricidad, fontanería y carpintería.",
+    "caption": "Coordinación de gremios: recurso gráfico de la serie sobre ejecución de reformas integrales.",
+    "source": "Serie aprobada de LinkedIn del 15/12/2026, Figma 121:44; diagrama reutilizado sin fotografías.",
+    "kind": "graphic"
+  }
 }

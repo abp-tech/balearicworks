@@ -43,6 +43,15 @@ def load_articles():
         for source in a['sources']:
             safe_url(source['url'])
         safe_url(a['author']['url'])
+        for picture in [a.get('image'), *a.get('gallery', [])]:
+            if not picture:
+                continue
+            for variant in picture['variants']:
+                asset = (ROOT / variant['src'].lstrip('/')).resolve()
+                if not asset.is_relative_to((ROOT / 'assets/articulos').resolve()) or not asset.is_file():
+                    raise ValueError(f'Imagen editorial no disponible: {path.name}')
+            if not picture['alt'] or not picture.get('source'):
+                raise ValueError(f'Falta descripción o procedencia de imagen: {path.name}')
         if a['status'] == 'published':
             if not a.get('reviewed') or not a['author']['name']:
                 raise ValueError(f'Falta revisión o autoría: {path.name}')
@@ -93,8 +102,23 @@ def date_label(a):
     return f'<time datetime="{E(a["datePublished"])}">{dt:%d/%m/%Y}</time>'
 
 
+def picture(p, role='card'):
+    if not p:
+        return ''
+    variants = p['variants']
+    original = max(variants, key=lambda v: v['width'])
+    srcset = ', '.join(f'{safe_url(v["src"])} {v["width"]}w' for v in variants)
+    sizes = '(max-width: 599px) calc(100vw - 48px), (max-width: 959px) calc((100vw - 108px) / 2), 632px' if role == 'card' else '(max-width: 959px) calc(100vw - 48px), 1088px'
+    if role == 'body':
+        sizes = '(max-width: 599px) calc(100vw - 48px), (max-width: 959px) calc((100vw - 104px) / 2), 360px'
+    loading = 'fetchpriority="high" loading="eager"' if role == 'cover' else 'loading="lazy"'
+    caption = f'<figcaption>{E(p["caption"])}</figcaption>' if p.get('caption') and role != 'card' else ''
+    label = f'<p class="micro">{E(p["label"])}</p>' if p.get('label') else ''
+    return f'''<figure class="editorial-imagen editorial-imagen--{role} editorial-imagen--{E(p.get('kind', 'photo'))}">{label}<img src="{safe_url(original['src'])}" srcset="{srcset}" sizes="{sizes}" width="{original['width']}" height="{original['height']}" alt="{E(p['alt'])}" {loading} decoding="async">{caption}</figure>'''
+
+
 def card(a):
-    return f'''<article class="articulo-tarjeta"><p class="micro">{E(a['category'])}</p>
+    return f'''<article class="articulo-tarjeta">{picture(a.get('image'))}<p class="micro">{E(a['category'])}</p>
 <h2><a href="{href(a)}">{E(a['title'])}</a></h2><p>{E(a['summary'])}</p>
 <p class="articulo-meta">{date_label(a)} · {a['readingMinutes']} min de lectura</p></article>'''
 
@@ -107,14 +131,19 @@ def breadcrumbs(a=None):
     return '<nav class="migas" aria-label="Ruta de navegación"><ol>' + trail + '</ol></nav>'
 
 
-def page(title, description, path, body, preview, schemas, indexable=True):
+def page(title, description, path, body, preview, schemas, indexable=True, image=None):
     url = ORIGIN + path
     noindex = preview or not indexable
     markup = json.dumps({'@context': 'https://schema.org', '@graph': schemas}, ensure_ascii=False).replace('<', '\\u003c')
+    social_image = ''
+    if image:
+        cover = max(image['variants'], key=lambda v: v['width'])
+        social_image = f'<meta property="og:image" content="{E(ORIGIN + cover["src"])}"><meta property="og:image:alt" content="{E(image["alt"])}"><meta property="og:image:width" content="{cover["width"]}"><meta property="og:image:height" content="{cover["height"]}">'
     return f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)} · Balearic Works</title><meta name="description" content="{E(description)}"><meta name="theme-color" content="#28306e">
 {'<meta name="robots" content="noindex, follow">' if noindex else ''}
 <link rel="canonical" href="{E(url)}"><meta property="og:type" content="{'article' if path != '/articulos/' else 'website'}"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Balearic Works"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(description)}"><meta property="og:url" content="{E(url)}">
+{social_image}
 <link rel="icon" href="/assets/logo-marca.svg" type="image/svg+xml"><link rel="preload" href="/assets/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/styles.css"><link rel="stylesheet" href="/css/articulos.css">
 <script type="application/ld+json">{markup}</script></head><body class="editorial"><a class="skip" href="#contenido">Ir al contenido</a>{header()}
 {'<p class="editorial-aviso">Vista editorial: los borradores no están publicados ni se incluyen en el sitemap.</p>' if preview else ''}
@@ -146,6 +175,8 @@ def detail_page(a, others, preview):
         if s.get('showServiceLink'):
             content += f'<p>Consulta el alcance del servicio: <a {event(a, "articulo_servicio")} href="{service_href}">{E(service_title)}</a>.</p>'
         sections.append(f'<section id="{s["id"]}"><h2>{E(s["title"])}</h2>{content}</section>')
+        if s['id'] == a.get('galleryAfter') and a.get('gallery'):
+            sections.append('<div class="editorial-galeria" role="group" aria-label="Imágenes de la publicación de locales y oficinas">' + ''.join(picture(p, 'body') for p in a['gallery']) + '</div>')
     sources = ''.join(f'<li><a href="{safe_url(s["url"])}">{E(s["label"])}</a></li>' for s in a['sources'])
     updated = ''
     if a['dateModified'] and a['dateModified'] != a['datePublished']:
@@ -153,6 +184,7 @@ def detail_page(a, others, preview):
     related = [o for o in others if o['slug'] != a['slug']][:2]
     related_html = '<section class="editorial-relacionados"><h2>Seguir leyendo</h2><div class="articulos-rejilla">' + ''.join(card(o) for o in related) + '</div></section>' if related else ''
     body = f'''<div class="contenedor">{breadcrumbs(a)}<article><header class="editorial-intro editorial-intro--detalle"><p class="micro">{E(a['category'])} / Mallorca</p><h1 class="hero">{E(a['title'])}</h1><p class="intro">{E(a['summary'])}</p><p class="articulo-meta">Por <a href="{safe_url(a['author']['url'])}">{E(a['author']['name'])}</a> · {date_label(a)}{updated} · {a['readingMinutes']} min de lectura</p></header>
+{picture(a.get('image'), 'cover')}
 <div class="lectura"><nav class="lectura-indice" aria-label="En este artículo"><p class="micro">En este artículo</p><ol>{toc}</ol><a class="lectura-servicio" {event(a, 'articulo_servicio')} href="{service_href}">{E(service_title)}</a></nav><div class="lectura-cuerpo">{''.join(sections)}
 {'<aside class="lectura-fuentes"><h2>Publicación de origen</h2><ul>' + sources + '</ul></aside>' if sources else ''}
 <aside class="editorial-cta"><p class="micro">De la lectura a tu inmueble</p><h2>Hablemos de tu próximo trabajo.</h2><p>Comparte la ubicación y la documentación disponible para valorar el siguiente paso.</p><div class="acciones"><a class="boton" {event(a, 'articulo_contacto')} href="/#contacto">Consultar mi proyecto</a><a {event(a, 'articulo_servicio')} href="{service_href}">{E(service_title)}</a></div></aside>
@@ -160,7 +192,9 @@ def detail_page(a, others, preview):
     schema = [breadcrumb_schema(a)]
     if a['status'] == 'published':
         schema.append({'@type': 'BlogPosting', '@id': ORIGIN + href(a) + '#article', 'mainEntityOfPage': ORIGIN + href(a), 'headline': a['title'], 'description': a['description'], 'inLanguage': 'es', 'articleSection': a['category'], 'datePublished': a['datePublished'], 'dateModified': a['dateModified'], 'author': {'@type': 'Organization', **a['author']}, 'publisher': {'@type': 'Organization', 'name': 'Balearic Works', 'url': ORIGIN + '/'}, 'citation': [s['url'] for s in a['sources']]})
-    return page(a['title'], a['description'], href(a), body, preview, schema)
+        if a.get('image'):
+            schema[-1]['image'] = ORIGIN + max(a['image']['variants'], key=lambda v: v['width'])['src']
+    return page(a['title'], a['description'], href(a), body, preview, schema, image=a.get('image'))
 
 
 def build(preview=False):

@@ -74,3 +74,11 @@ Guías oficiales de referencia: [datos estructurados Article](https://developers
 ## Figma y alcance de esta entrega
 
 Diseño en el archivo actual de Balearic Works, página Web actual: listado y detalle, escritorio y móvil. Integración en el repositorio `abp-tech/balearicworks` mediante propuesta de cambios; no se modifica la rama pública automáticamente mientras los artículos estén en revisión.
+
+## Imágenes incorporadas
+
+- Locales y oficinas: originales fotográficos de la publicación empresarial de LinkedIn del 11/12/2026, con portada del estado terminado y comparación antes/después dentro del artículo. La referencia es la publicación de origen; no se inventa el nombre ni la ficha de una obra.
+- Reformas integrales: diagrama de coordinación reutilizado de la serie aprobada del 15/12/2026. Se identifica como recurso gráfico, sin sustituirlo por fotografías descartadas ni presentarlo como un caso ejecutado.
+- Miniatura y portada comparten el recurso principal en escritorio y móvil. Cada imagen tiene descripción, dimensiones, procedencia y variantes locales. Los metadatos de los artículos publicados y las vistas de enlace utilizan su portada real.
+- Fotografías WebP de 480, 768 y hasta 1280 px (máximo aproximado 66 KB por archivo); gráfico WebP sin pérdida de 1080 px (5 KB). Las miniaturas y las imágenes interiores se cargan de forma diferida, con tamaños ajustados al espacio disponible.
+- El contenido guarda la procedencia en `image.source` / `gallery[].source`. Antes de reutilizar nuevas fotos de redes, comprobar su autorización; el hecho de estar en un perfil ajeno no concede permiso.

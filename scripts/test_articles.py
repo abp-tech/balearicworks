@@ -47,6 +47,8 @@ class PublishingTests(unittest.TestCase):
         builder.build()
         text = (self.root / 'articulos' / a['slug'] / 'index.html').read_text()
         self.assertIn('BlogPosting', text)
+        self.assertIn('og:image', text)
+        self.assertIn('coordinacion-gremios-1080.webp', text)
         self.assertIn('href="/#reformas-integrales"', text)
         self.assertIn('href="/#contacto"', text)
         self.assertNotIn('noindex', text)
@@ -59,6 +61,19 @@ class PublishingTests(unittest.TestCase):
         path.write_text(json.dumps(a))
         with self.assertRaises(ValueError):
             builder.build()
+
+    def test_images_are_responsive_and_missing_local_assets_block_publication(self):
+        articles = builder.load_articles()
+        a = next(a for a in articles if a['service'] == 'locales')
+        text = builder.detail_page(a, articles, True)
+        self.assertIn('srcset=', text)
+        self.assertIn('loading="lazy"', text)
+        self.assertIn('fetchpriority="high"', text)
+        self.assertIn('editorial-galeria', text)
+        asset = self.root / a['image']['variants'][0]['src'].lstrip('/')
+        asset.unlink()
+        with self.assertRaises(ValueError):
+            builder.load_articles()
 
     def test_unsafe_source_links_and_duplicate_anchors_are_rejected(self):
         a = copy.deepcopy(builder.load_articles()[0])
