@@ -84,7 +84,7 @@
     aviso.innerHTML =
       '<p id="cookies-titulo" class="cookies__titulo">Cookies de medición</p>' +
       '<p class="cookies__texto">Usamos Google Analytics, solo si lo aceptas, para saber cuántas personas visitan la web y qué botones de contacto se usan. ' +
-      'Más información en la <a href="cookies.html">política de cookies</a>.</p>' +
+      'Más información en la <a href="/cookies.html">política de cookies</a>.</p>' +
       '<div class="cookies__acciones">' +
       '<button type="button" class="cookies__boton" data-cookies="no">Rechazar</button>' +
       '<button type="button" class="cookies__boton" data-cookies="si">Aceptar</button>' +
@@ -107,6 +107,8 @@
     var datos = { ubicacion: el.getAttribute('data-ubicacion') || '' };
     var servicio = el.getAttribute('data-servicio');
     if (servicio) { datos.servicio = servicio; }
+    var articulo = el.getAttribute('data-articulo');
+    if (articulo) { datos.articulo = articulo; }
     window.gtag('event', el.getAttribute('data-evento'), datos);
   });
 

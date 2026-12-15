@@ -16,7 +16,7 @@ Para verla en local basta con abrir `index.html` en el navegador.
 - Cambiar `info@balearicworks.es` por `info@balearicworks.es` cuando esté activo (en `index.html` y `aviso-legal.html`).
 - Formulario de contacto (requiere servicio de envío) y política de privacidad.
 - Política de cookies y banner solo si se añade analítica u otros servicios que usen cookies.
-- Confirmar con el asesor el cambio de denominación (AKKO Services Property Care, S.L.U. → Balearic Building Works, S.L. Unipersonal), pendiente de inscripción en el Registro Mercantil.
+- Revisar con el asesor que los datos legales y registrales publicados se mantengan actualizados.
 - Imágenes de los servicios (reformas integrales y mantenimiento).
 - No subir a este repositorio (público) documentos con datos personales, como la copia del poder notarial.
 
@@ -56,3 +56,24 @@ DNSSEC puede seguir activado: los nameservers no cambian, solo se añaden regist
 - En el panel de Web3Forms (app.web3forms.com) debe estar activado **hCaptcha** como opción de bloqueo de spam.
 - Evento GA4 `generate_lead` al enviar, solo si hay consentimiento de cookies de medición.
 - `privacidad.html`: política de privacidad (borrador, a revisar por el asesor). `cookies.html` incluye hCaptcha.
+
+## Artículos y guías
+
+- `articulos/`: listado HTML estático generado. Los detalles se generan al publicar cada artículo.
+- `content/articles/`: contenido estructurado editable con estados `draft` / `published`.
+- `scripts/build_articles.py`: genera páginas, metadatos y sitemap; excluye los borradores de producción.
+- `css/articulos.css`: estilos editoriales responsive y navegación móvil.
+- [Estrategia, flujo de trabajo y medición](docs/estrategia-articulos.md).
+
+Para revisar los dos primeros borradores sin publicarlos:
+
+```sh
+python3 scripts/build_articles.py --preview
+python3 -m http.server 8765 --directory preview
+```
+
+Abrir `http://localhost:8765/articulos/`. La carpeta `preview/` no se sube a GitHub.
+
+Después de revisar un artículo, completar autoría y fechas reales, marcar `reviewed: true` y `status: published`, y ejecutar `python3 scripts/build_articles.py`. Subir también el HTML generado y el sitemap. La documentación explica los enlaces hacia la landing y Contacto.
+
+Comprobaciones: `python3 scripts/test_articles.py`.
