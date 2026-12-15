@@ -18,6 +18,7 @@
   <link rel="icon" href="assets/logo-marca.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/articulos.css">
 
   <script type="application/ld+json">
   {
@@ -60,9 +61,11 @@
 
       <nav class="nav" aria-label="Principal">
         <a class="nav__enlace" href="#servicios">Servicios</a>
+        <a class="nav__enlace" href="/articulos/">Artículos</a>
         <a class="nav__enlace" href="#contacto">Contacto</a>
         <a class="boton" data-evento="pedir_presupuesto" data-ubicacion="cabecera" href="#contacto">Pedir presupuesto <span aria-hidden="true">↗</span></a>
       </nav>
+      <details class="nav-movil"><summary>Menú</summary><nav aria-label="Principal móvil"><a href="/">Inicio</a><a href="/#servicios">Servicios</a><a href="/articulos/">Artículos</a><a href="/#contacto">Contacto</a></nav></details>
     </div>
   </header>
 
@@ -100,7 +103,7 @@
             <h2 id="servicios-titulo" class="titulo titulo--navy">Renovar y conservar.</h2>
 
             <ul class="lista">
-              <li class="fila">
+              <li class="fila" id="reformas-integrales">
                 <span class="micro fila__num">01</span>
                 <div class="fila__texto">
                   <h3 class="titulo titulo--navy">Reformas integrales</h3>
@@ -108,7 +111,7 @@
                 </div>
                 <a class="fila__enlace" data-evento="consultar_servicio" data-ubicacion="servicios" data-servicio="reformas_integrales" href="#contacto">Consultar <span aria-hidden="true">↗</span></a>
               </li>
-              <li class="fila">
+              <li class="fila" id="mantenimiento-propiedades">
                 <span class="micro fila__num">02</span>
                 <div class="fila__texto">
                   <h3 class="titulo titulo--navy">Mantenimiento de propiedades</h3>
@@ -140,7 +143,7 @@
                 </div>
                 <a class="fila__enlace" data-evento="consultar_servicio" data-ubicacion="proyectos" data-servicio="hoteles" href="#contacto">Consultar proyecto <span aria-hidden="true">↗</span></a>
               </li>
-              <li class="fila">
+              <li class="fila" id="locales-oficinas">
                 <span class="micro fila__num">02</span>
                 <div class="fila__texto">
                   <h3 class="titulo">Locales y oficinas</h3>
@@ -188,6 +191,8 @@
         </div>
       </div>
     </section>
+
+    <section class="inicio-articulos" aria-labelledby="articulos-inicio"><div class="contenedor"><p class="micro">Artículos / Criterio y ejecución</p><h2 class="titulo titulo--navy" id="articulos-inicio">Antes de empezar, conoce el proceso.</h2><p class="intro">Guías para preparar una reforma, cuidar tu propiedad y entender cómo se ejecutan los trabajos.</p><a class="boton boton--linea" data-evento="ver_articulos" data-ubicacion="inicio" href="/articulos/">Explorar artículos</a></div></section>
 
     <!-- Contacto -->
     <section id="contacto" class="contacto" aria-labelledby="contacto-titulo">
@@ -295,6 +300,7 @@
             <li><a href="#servicios">Reformas integrales</a></li>
             <li><a href="#servicios">Mantenimiento de propiedades</a></li>
             <li><a href="#contacto">Hoteles y locales</a></li>
+            <li><a href="/articulos/">Artículos y guías</a></li>
           </ul>
         </div>
         <div>
