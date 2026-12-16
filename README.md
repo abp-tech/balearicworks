@@ -1,58 +1,32 @@
-# balearicworks
-Reformas integrales y mantenimiento de propiedades en Mallorca. Equipo y medios propios para viviendas, villas y espacios profesionales.
+# Balearic Works — propuesta multipágina
 
-## Estructura
+Esta rama traslada el diseño aprobado de Figma a una web estática responsive. La implementación nueva está en `src/`, `content/articles/` y `assets/web/`. Los archivos de la landing publicada en la raíz permanecen intactos.
 
-- `index.html` · página única: presentación, servicios, proyectos a medida (hoteles y locales), proceso y contacto.
-- `aviso-legal.html` · borrador de aviso legal (identificación de la sociedad según LSSI). Revisar con el asesor antes de darlo por definitivo.
-- `css/styles.css` · estilos. Diseño de escritorio de Figma (1440 px) y versión móvil responsive con barra fija Llamar / WhatsApp.
-- `assets/` · logo, fotografía y fuente Figtree autoalojada. Ver `assets/README.md`.
-- `robots.txt`, `sitemap.xml`, `CNAME` (dominio para GitHub Pages).
+## Revisar sin publicar
 
-Para verla en local basta con abrir `index.html` en el navegador.
+```sh
+python3 scripts/build_site.py
+python3 scripts/check_preview.py
+python3 -m http.server 8790 --bind 127.0.0.1 --directory preview
+```
 
-## Pendiente
+Abrir http://127.0.0.1:8790/revision.html. El visor permite seleccionar página y comparar escritorio (1440), tablet (768) y móvil (390). No requiere instalar paquetes ni ejecutar una compilación de JavaScript.
 
-- Cambiar `info@balearicworks.es` por `info@balearicworks.es` cuando esté activo (en `index.html` y `aviso-legal.html`).
-- Formulario de contacto (requiere servicio de envío) y política de privacidad.
-- Política de cookies y banner solo si se añade analítica u otros servicios que usen cookies.
-- Confirmar con el asesor el cambio de denominación (AKKO Services Property Care, S.L.U. → Balearic Building Works, S.L. Unipersonal), pendiente de inscripción en el Registro Mercantil.
-- Imágenes de los servicios (reformas integrales y mantenimiento).
-- No subir a este repositorio (público) documentos con datos personales, como la copia del poder notarial.
+El generador produce únicamente `preview/`, excluida de Git. No modifica la raíz, `CNAME`, la rama `main` ni la configuración de GitHub Pages. No hay despliegue automático en esta propuesta.
 
-## Publicación (GitHub Pages + cdmon)
+La previsualización lleva `noindex, nofollow` y `robots.txt` cerrado. El formulario solo valida: **no envía solicitudes**. Los estados de confirmación y error se pueden revisar desde el visor.
 
-Sitio estático servido desde la rama `main`, carpeta raíz. El archivo `CNAME` fija el dominio `balearicworks.es`.
+## Diseño y contenido
 
-1. **GitHub:** Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`. En *Custom domain* escribir `balearicworks.es`. Cuando el DNS propague, marcar *Enforce HTTPS*.
-2. **cdmon** (Dominios → balearicworks.es → Gestionar registros (zona)): mantener los DNS de cdmon y añadir:
+- Fuente de diseño: archivo Figma `CQHv1WfVxYL112z4N2g696`, versión de cierre `2433613077570009077`.
+- Inicio, Servicios, cuatro servicios, Empresa, Contacto, listado y dos detalles de artículo; estados auxiliares y páginas legales.
+- Fondo arena en servicios, fuente Figtree local, imágenes aprobadas con sus encuadres de escritorio y móvil.
+- HTML semántico por URL, breadcrumbs y navegación compartida. Sin framework, analítica, mapas incrustados ni servicios externos durante la carga.
+- Imágenes WebP responsive; carga diferida bajo el primer bloque. Los originales grandes y referencias temporales de Figma no forman parte del código distribuido.
+- `src/design.json` conserva el contenido y las propiedades necesarias de los nodos de Figma; `scripts/build_site.py` genera el HTML. `src/site.css` y `src/site.js` contienen presentación e interacción compartidas.
 
-| Tipo | Host | Valor |
-|---|---|---|
-| A | @ | 185.199.108.153 |
-| A | @ | 185.199.109.153 |
-| A | @ | 185.199.110.153 |
-| A | @ | 185.199.111.153 |
-| AAAA | @ | 2606:50c0:8000::153 |
-| AAAA | @ | 2606:50c0:8001::153 |
-| AAAA | @ | 2606:50c0:8002::153 |
-| AAAA | @ | 2606:50c0:8003::153 |
-| CNAME | www | abp-tech.github.io |
+## Antes de autorizar un despliegue
 
-DNSSEC puede seguir activado: los nameservers no cambian, solo se añaden registros a la zona.
+Revisar visualmente esta propuesta; cerrar los borradores editoriales y validar los textos legales. Las páginas legales conservan el contenido existente adaptado al nuevo estilo. Después se debe preparar expresamente el envío real del formulario y una compilación de publicación con indexación y sitemap. Esta rama no realiza ese paso.
 
-## Medición (Google Analytics 4)
-
-- `js/consentimiento.js`: aviso de cookies y carga de GA4 solo tras «Aceptar».
-- Para activarla, `GA_ID` contiene el ID de medición de la propiedad GA4 de balearicworks.es (`G-SXQL8TMJB2`).
-- Eventos (atributos `data-evento` en el HTML): `pedir_presupuesto`, `click_whatsapp`, `click_telefono`, `click_email`, `consultar_servicio`. Parámetros: `ubicacion` (cabecera, hero, servicios, proyectos, contacto, pie, barra_movil) y `servicio`.
-- Marcar como eventos clave en GA4: `click_whatsapp`, `click_telefono`, `click_email`.
-- `cookies.html`: política de cookies.
-
-## Formulario de contacto (Web3Forms)
-
-- `index.html` (sección Contacto) envía a `https://api.web3forms.com/submit` con la clave de acceso pública del formulario. Las solicitudes llegan a info@balearicworks.es.
-- `js/formulario.js`: validación en español, hCaptcha (cargado al empezar a usar el formulario), campo trampa `botcheck`, trampa de tiempo (3 s: pide volver a pulsar, no descarta la solicitud), límite de enlaces en el mensaje y envío por fetch. Sin JavaScript el formulario envía igualmente a Web3Forms.
-- En el panel de Web3Forms (app.web3forms.com) debe estar activado **hCaptcha** como opción de bloqueo de spam.
-- Evento GA4 `generate_lead` al enviar, solo si hay consentimiento de cookies de medición.
-- `privacidad.html`: política de privacidad (borrador, a revisar por el asesor). `cookies.html` incluye hCaptcha.
+Ver `docs/REVISION.md` para el alcance de las comprobaciones.
