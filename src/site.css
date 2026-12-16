@@ -26,3 +26,6 @@
 .footer-label{text-transform:uppercase}
 h1{min-width:0}
 @media(max-width:359px){.hero-section h1,.article-index-hero h1{font-size:38px;line-height:42px}}
+
+.button:disabled{opacity:.65;cursor:wait}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

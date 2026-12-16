@@ -1,4 +1,4 @@
-/* Balearic Works preview: no analytics, submissions or third-party requests. */
+/* Balearic Works: no analytics or third-party scripts. Form requests occur on submission only. */
 (() => {
   'use strict';
   const menu = document.getElementById('menu');
@@ -29,6 +29,9 @@
   }
   const form = document.getElementById('formulario');
   if (form) {
+    const preview = form.dataset.preview === 'true';
+    const loadedAt = Date.now();
+    const submit = form.querySelector('button[type="submit"]');
     form.setAttribute('novalidate', '');
     const status = document.getElementById('form-status');
     const phone = form.elements.telefono;
@@ -43,8 +46,9 @@
     if (requested && [...form.elements.proyecto.options].some(o => o.value === requested)) {
       form.elements.proyecto.value = requested;
     }
-    form.addEventListener('submit', event => {
+    form.addEventListener('submit', async event => {
       event.preventDefault();
+      if (submit.disabled) return;
       status.hidden = true;
       form.querySelectorAll('[aria-invalid]').forEach(n => n.removeAttribute('aria-invalid'));
       let first = null;
@@ -67,8 +71,52 @@
       status.hidden = false;
       status.classList.toggle('is-error', Boolean(first));
       status.setAttribute('role', first ? 'alert' : 'status');
-      status.textContent = first ? message : 'Datos correctos. Esta es una previsualización: no se ha enviado ninguna solicitud.';
-      if (first) first.focus(); else status.focus();
+      if (first) {
+        status.textContent = message;
+        first.focus();
+        return;
+      }
+      if (preview) {
+        status.textContent = 'Datos correctos. Esta es una previsualización: no se ha enviado ninguna solicitud.';
+        status.focus();
+        return;
+      }
+      if (form.elements.botcheck?.checked) return;
+      if (Date.now() - loadedAt < 3000) {
+        status.textContent = 'Un segundo… vuelve a pulsar «Enviar consulta».';
+        return;
+      }
+      form.elements.consentimiento.value = 'Acepta la política de privacidad el ' + new Date().toISOString();
+      form.elements.subject.value = 'Solicitud web · ' + form.elements.proyecto.value + ' · ' + form.elements.nombre.value.trim();
+      const payload = Object.fromEntries(new FormData(form));
+      delete payload.botcheck;
+      delete payload.redirect;
+      if (!payload.email?.trim()) delete payload.email;
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 15000);
+      submit.disabled = true;
+      form.setAttribute('aria-busy', 'true');
+      status.textContent = 'Enviando tu consulta…';
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(payload),
+          signal: controller.signal
+        });
+        const result = await response.json();
+        if (!response.ok || result.success !== true) throw new Error('Submission failed');
+        location.assign(new URL('../solicitud-enviada/', location.href).href);
+      } catch (_) {
+        status.classList.add('is-error');
+        status.setAttribute('role', 'alert');
+        status.textContent = 'No hemos podido enviar la consulta. Tus datos siguen en el formulario. Inténtalo de nuevo o contacta por teléfono, WhatsApp o correo electrónico.';
+        status.focus();
+        submit.disabled = false;
+      } finally {
+        clearTimeout(timeout);
+        form.removeAttribute('aria-busy');
+      }
     });
   }
   document.getElementById('return-to-form')?.addEventListener('click', () => {
@@ -76,6 +124,6 @@
     else location.href = '../contacto/#formulario';
   });
   document.querySelectorAll('button.enlace-boton').forEach(button => {
-    button.addEventListener('click', () => alert('Esta previsualización no carga analítica ni servicios que requieran consentimiento.'));
+    button.addEventListener('click', () => alert('Esta web no carga analítica ni cookies opcionales.'));
   });
 })();

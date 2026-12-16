@@ -1,6 +1,6 @@
 {
   "slug": "ejecucion-reforma-integral-mallorca",
-  "status": "draft",
+  "status": "published",
   "title": "Cómo se ejecuta una reforma integral en Mallorca",
   "description": "Equipo propio, coordinación de gremios y revisión de acabados: qué conviene definir para ejecutar una reforma integral de vivienda en Mallorca.",
   "category": "Reformas integrales",
@@ -9,10 +9,10 @@
     "name": "Balearic Works",
     "url": "https://balearicworks.es/"
   },
-  "datePublished": null,
-  "dateModified": null,
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
   "service": "reformas",
-  "reviewed": false,
+  "reviewed": true,
   "sources": [],
   "sections": [
     {

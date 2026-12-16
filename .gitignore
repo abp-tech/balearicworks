@@ -6,3 +6,5 @@ __pycache__/
 *.pyc
 docs/*.png
 .DS_Store
+
+_site/

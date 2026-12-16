@@ -1,13 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://balearicworks.es/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://balearicworks.es/aviso-legal.html</loc><lastmod>2026-11-18</lastmod></url>
-  <url>
-    <loc>https://balearicworks.es/cookies.html</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://balearicworks.es/privacidad.html</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-</urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://balearicworks.es/</loc></url><url><loc>https://balearicworks.es/servicios/</loc></url><url><loc>https://balearicworks.es/empresa/</loc></url><url><loc>https://balearicworks.es/contacto/</loc></url><url><loc>https://balearicworks.es/articulos/</loc></url><url><loc>https://balearicworks.es/servicios/reformas-integrales-mallorca/</loc></url><url><loc>https://balearicworks.es/servicios/mantenimiento-propiedades-mallorca/</loc></url><url><loc>https://balearicworks.es/servicios/renovacion-hoteles-mallorca/</loc></url><url><loc>https://balearicworks.es/servicios/adecuacion-locales-oficinas-mallorca/</loc></url><url><loc>https://balearicworks.es/articulos/adecuacion-locales-oficinas-mallorca/</loc></url><url><loc>https://balearicworks.es/articulos/ejecucion-reforma-integral-mallorca/</loc></url><url><loc>https://balearicworks.es/aviso-legal.html</loc></url><url><loc>https://balearicworks.es/privacidad.html</loc></url><url><loc>https://balearicworks.es/cookies.html</loc></url></urlset>

@@ -1,6 +1,6 @@
 {
   "slug": "adecuacion-locales-oficinas-mallorca",
-  "status": "draft",
+  "status": "published",
   "title": "Adecuación de locales y oficinas en Mallorca: del proyecto a la ejecución",
   "description": "Qué información preparar y cómo coordinar los trabajos para adecuar un local u oficina en Mallorca según el proyecto del arquitecto o interiorista.",
   "category": "Locales y oficinas",
@@ -9,10 +9,10 @@
     "name": "Balearic Works",
     "url": "https://balearicworks.es/"
   },
-  "datePublished": null,
-  "dateModified": null,
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
   "service": "locales",
-  "reviewed": false,
+  "reviewed": true,
   "sources": [
     {
       "label": "Publicación de Balearic Works en LinkedIn",

@@ -2,7 +2,7 @@
 """Build the reviewed, static multipage site. Default output is a safe preview.
 
 No framework, runtime template engine, analytics or remote fonts are required.
-The legacy Pages root is deliberately not overwritten by this command.
+Build output is isolated; production files are copied to the Pages root only for an authorized release.
 """
 import argparse
 import html
@@ -17,6 +17,7 @@ DESIGN = json.loads((DESIGN_FILE if DESIGN_FILE.exists() else ROOT / 'src/figma-
 IMAGES = json.loads((ROOT / 'src/images.json').read_text())
 USED = {}
 BASE = 'https://balearicworks.es'
+FORM_SETTINGS = json.loads((ROOT / 'src/form-settings.json').read_text())
 PHONE = '+34 621 210 483'
 MAP = 'https://www.google.com/maps/dir/?api=1&destination=Carrer%20Projecte%20Home%2C%203%2C%20Llevant%2C%2007007%20Palma%2C%20Illes%20Balears'
 
@@ -85,7 +86,7 @@ def footer():
 <nav class="footer-services" aria-label="Servicios"><h2 class="footer-label">Servicios</h2>{service_links}{link('Todos los servicios', '/servicios/')}</nav>
 <nav class="footer-company" aria-label="Balearic Works"><h2 class="footer-label">Balearic Works</h2>{link('Empresa y equipo', '/empresa/')}{link('Solicitar presupuesto', '/contacto/')}{link('Artículos y guías', '/articulos/')}</nav>
 <div class="footer-contact"><h2 class="footer-label">Contacto en Mallorca</h2><address>Carrer Projecte Home, 3<br>07007 Palma, Illes Balears</address>{link(PHONE, 'tel:+34621210483')}<p class="small">L–V · 09:00–21:00<br>Sábado · 09:00–15:00</p>{link('Contactar con el equipo', '/contacto/')}</div></div>
-<div class="sustainability"><h2>Diseño web sostenible</h2><p>Diseñada con criterios de sencillez y eficiencia para reducir los datos transferidos y el consumo de recursos. Mediremos su impacto cuando la web esté publicada.</p></div>
+<div class="sustainability"><h2>Diseño web sostenible</h2><p>Diseñada con criterios de sencillez y eficiencia para reducir los datos transferidos y el consumo de recursos.</p></div>
 <div class="footer-bottom"><p>© 2026 Balearic Works</p><nav aria-label="Información legal">{legal_links()}</nav><a class="design-credit" href="https://www.digitallestudi.com/">Site by <img src="/assets/web/credito-digital.svg" width="48.75" height="16.251" alt="Digitall"></a></div></div></footer>'''
 
 
@@ -145,7 +146,7 @@ def direct_channels(email=False):
 
 
 def cta(intro, number='05', extra=False):
-    return f'<section class="cta"><div class="container cta-grid"><div class="cta-copy"><p class="eyebrow">{number} / Hablemos</p><h2>Cuéntanos<br>qué necesitas.</h2><p class="intro">{intro}</p>{button(inverse=True)}{link("Conocer nuestros servicios", "/servicios/") if extra else ""}</div>{direct_channels()}</div></section>'
+    return f'<section class="cta" id="contacto"><div class="container cta-grid"><div class="cta-copy"><p class="eyebrow">{number} / Hablemos</p><h2>Cuéntanos<br>qué necesitas.</h2><p class="intro">{intro}</p>{button(inverse=True)}{link("Conocer nuestros servicios", "/servicios/") if extra else ""}</div>{direct_channels()}</div></section>'
 
 
 SERVICES = [
@@ -245,13 +246,16 @@ def contact():
     fields=field('Nombre *','nombre',required=True,wide=True,autocomplete='name')+'<p class="form-note field--wide" id="contact-rule">Teléfono o correo: facilita al menos uno para que podamos responderte.</p>'+field('Teléfono / WhatsApp','telefono','tel',autocomplete='tel')+field('Correo electrónico','email','email',autocomplete='email')
     fields+=field('Servicio *','proyecto',required=True,options=[('','Selecciona un servicio')]+[(s['name'],s['name']) for s in SERVICES]+[('Otra consulta / Sin definir','Otra consulta / No lo tengo claro')])
     fields+=field('Municipio del inmueble *','municipio',required=True,placeholder='Municipio o «Por confirmar»')+field('Empresa (opcional)','empresa',autocomplete='organization')+field('Plazo orientativo','plazo',options=[('Sin definir','Sin definir'),('Lo antes posible','Lo antes posible'),('1–3 meses','1–3 meses'),('3–6 meses','3–6 meses'),('Más adelante','Más adelante')])+field('Qué necesitas *','mensaje','textarea',True,placeholder='Qué quieres reformar o mantener y el estado del inmueble.',wide=True)
-    form=f'''<form method="post" id="formulario" class="contact-form" data-preview="true" aria-labelledby="form-title" aria-describedby="contact-rule"><h2 id="form-title">Envíanos tu consulta</h2><p class="form-note field--wide">Los campos con * son obligatorios.</p>{fields}
+    form_action = '' if PREVIEW else ' action="'+esc(FORM_SETTINGS['endpoint'])+'"'
+    hidden_fields = '' if PREVIEW else '<input type="hidden" name="access_key" value="'+esc(FORM_SETTINGS['access_key'])+'"><input type="hidden" name="subject" value="Solicitud web · Balearic Works"><input type="hidden" name="from_name" value="Balearic Works · Web"><input type="hidden" name="redirect" value="'+BASE+'/solicitud-enviada/"><input type="hidden" name="consentimiento" value="Acepta la política de privacidad"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden>'
+    review_note = '<p class="review-note field--wide">Previsualización: este formulario permite revisar los campos y la validación; no envía datos.</p>' if PREVIEW else ''
+    form=f'''<form method="post"{form_action} id="formulario" class="contact-form" data-preview="{str(PREVIEW).lower()}" aria-labelledby="form-title" aria-describedby="contact-rule">{hidden_fields}<h2 id="form-title">Envíanos tu consulta</h2><p class="form-note field--wide">Los campos con * son obligatorios.</p>{fields}
 <fieldset class="field--wide contact-preference" hidden><legend>¿Cómo prefieres que te contactemos?</legend>{''.join('<label><input type="radio" name="via" value="'+v+'"> '+v+'</label>' for v in ['Teléfono','WhatsApp','Correo'])}</fieldset>
 <label class="consent field--wide"><input type="checkbox" name="privacidad" required><span>He leído la {link('política de privacidad','/privacidad.html')} y acepto que Balearic Building Works, S.L. Unipersonal trate mis datos para responder a mi solicitud. *</span></label>
 <div class="form-actions field--wide"><button class="button" type="submit"><span>Enviar consulta</span>{arrow()}</button><p class="form-note">{t(p,'166:2307')}</p></div>
 <p class="form-status field--wide" id="form-status" role="status" tabindex="-1" hidden></p>
 <p class="form-legal field--wide">Información básica sobre protección de datos. Responsable: Balearic Building Works, S.L. Unipersonal. Finalidad: atender tu solicitud y, en su caso, elaborar un presupuesto. Base jurídica: tu consentimiento. Derechos: acceso, rectificación, supresión y otros, escribiendo a info@balearicworks.es. Más información en la {link('política de privacidad','/privacidad.html')}.</p>
-<p class="review-note field--wide">Previsualización: este formulario permite revisar los campos y la validación; no envía datos.</p></form>'''
+{review_note}</form>'''
     mobile_location=location.replace('class="location"','class="location location--mobile"')
     result='<section class="contact-section"><div class="container">'+breadcrumbs([('Contacto',None)])+'<div class="contact-grid"><div class="contact-copy"><h1>Cuéntanos<br>qué necesitas.</h1><p class="intro">'+t(p,'7:802')+'</p>'+direct_channels(True)+location+'</div>'+form+mobile_location+'</div></div></section>'
     cards='<div class="three-columns after-send">'+''.join('<div><span class="eyebrow">0'+str(i+1)+'</span><h3>'+t(p,a)+'</h3><p>'+t(p,b)+'</p></div>' for i,(a,b) in enumerate([('196:2359','196:2360'),('196:2363','196:2364'),('196:2367','196:2368')]))+'</div>'
@@ -269,8 +273,8 @@ def article_cards(articles,home_page=False):
         key=['I228:2220;145:2190','I228:2229;145:2190'][i]
         mkey=['I228:2271;145:2190','I228:2280;145:2190'][i]
         img=photo(index_page,key,a['image']['alt'],'article-thumbnail',mobile=('129:2463',mkey),sizes='(min-width: 960px) 30vw, calc(100vw - 48px)')
-        cards.append('<article class="article-card">'+link(img,article_url(a),'image-link',aria_label=a['title'])+'<p class="eyebrow">'+esc(a['category'])+'</p><h3>'+link(esc(a['title']),article_url(a))+'</h3><p>'+esc(a['summary'])+'</p><p class="small muted">Borrador editorial · Pendiente de revisión</p><p class="small muted">3 min de lectura</p></article>')
-    if PREVIEW:
+        cards.append('<article class="article-card">'+link(img,article_url(a),'image-link',aria_label=a['title'])+'<p class="eyebrow">'+esc(a['category'])+'</p><h3>'+link(esc(a['title']),article_url(a))+'</h3><p>'+esc(a['summary'])+'</p><p class="small muted">Guía práctica</p><p class="small muted">3 min de lectura</p></article>')
+    if True:  # Keep the approved third column as a clearly labelled upcoming guide.
         img=photo('129:2437','I228:2238;145:2190','Detalle del inmueble: conservación y mantenimiento','article-thumbnail',mobile=('129:2463','I228:2289;145:2190'),sizes='(min-width: 960px) 30vw, calc(100vw - 48px)')
         cards.append('<article class="article-card article-card--upcoming">'+img+'<p class="eyebrow">Mantenimiento</p><h3>Qué revisar en el mantenimiento de una vivienda en Mallorca</h3><p>Cómo reunir incidencias y preparar una primera revisión del inmueble.</p><p class="small muted">Próximamente · Artículo en preparación</p></article>')
     return '<div class="three-columns article-grid">'+''.join(cards)+'</div>'
@@ -289,7 +293,7 @@ def article_detail(a,articles):
     m='129:2549' if local else '129:2506'
     cover=photo(p,'137:2234' if local else '229:2205',a['image']['alt'],'article-cover',mobile=(m,'137:2246' if local else '229:2207'),sizes='(min-width: 960px) calc(100vw - 128px), calc(100vw - 48px)',priority=True)
     category=esc(a['category'])+' / Mallorca'
-    head='<section class="article-shell"><div class="container"><div class="article-header">'+breadcrumbs([('Artículos','/articulos/'),('Locales y oficinas' if local else 'Reforma integral',None)])+'<p class="eyebrow">'+category+'</p><h1>'+esc(a['title'])+'</h1><p class="intro">'+esc(a['summary'])+'</p><p class="small muted">Por Balearic Works · 3 min de lectura<br>Borrador editorial · Pendiente de revisión</p>'+cover+'<p class="small muted">'+t(p,'137:2235' if local else '137:2216')+'</p></div>'
+    head='<section class="article-shell"><div class="container"><div class="article-header">'+breadcrumbs([('Artículos','/articulos/'),('Locales y oficinas' if local else 'Reforma integral',None)])+'<p class="eyebrow">'+category+'</p><h1>'+esc(a['title'])+'</h1><p class="intro">'+esc(a['summary'])+'</p><p class="small muted">Por Balearic Works · 3 min de lectura<br>Guía práctica</p>'+cover+'<p class="small muted">'+t(p,'137:2235' if local else '137:2216')+'</p></div>'
     toc='<nav class="article-toc" aria-label="En este artículo"><p class="eyebrow">En este artículo</p>'+''.join(link(esc(s['title']),'#'+s['id']) for s in a['sections'])+'</nav>'
     sections=[]
     for s in a['sections']:
@@ -311,7 +315,7 @@ def article_detail(a,articles):
 
 
 def legal_page(filename):
-    original=(ROOT/filename).read_text()
+    original=(ROOT/'src/legal'/filename).read_text()
     match=re.search(r'<main\b[^>]*>(.*?)</main>',original,re.S)
     if not match: raise ValueError('Missing legal content: '+filename)
     # Keep the existing published legal text; style it with the shared shell.
@@ -328,7 +332,8 @@ def state_page(success):
 def shell(title,description,body,active='',path='/',raw_main=False):
     schema={'@context':'https://schema.org','@type':'HomeAndConstructionBusiness','@id':BASE+'/#empresa','name':'Balearic Works','url':BASE+'/','telephone':'+34621210483','email':'info@balearicworks.es','areaServed':{'@type':'Place','name':'Mallorca'},'address':{'@type':'PostalAddress','streetAddress':'Carrer Projecte Home, 3','postalCode':'07007','addressLocality':'Palma','addressRegion':'Illes Balears','addressCountry':'ES'}}
     schema_json=json.dumps(schema,ensure_ascii=False).replace('</','<\\/')
-    return f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)} | Balearic Works</title><meta name="description" content="{esc(description)}"><meta name="robots" content="{'noindex,nofollow' if PREVIEW else 'index,follow'}"><link rel="canonical" href="{BASE+path}"><meta name="theme-color" content="#28306e"><meta property="og:type" content="website"><meta property="og:title" content="{esc(title)} | Balearic Works"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{BASE+path}"><link rel="icon" type="image/svg+xml" href="/assets/web/simbolo.svg"><link rel="preload" as="font" href="/assets/fonts/figtree-latin-wght-normal.woff2" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/site.css"><script src="/js/site.js" defer></script><script type="application/ld+json">{schema_json}</script></head><body data-preview="{'true' if PREVIEW else 'false'}">{header(active)}{body if raw_main else '<main id="contenido">'+body+'</main>'}{footer()}</body></html>'''
+    robots='noindex,nofollow' if PREVIEW else ('noindex,follow' if path in ['/solicitud-enviada/','/error-envio/','/404.html'] else 'index,follow')
+    return f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)} | Balearic Works</title><meta name="description" content="{esc(description)}"><meta name="robots" content="{robots}"><link rel="canonical" href="{BASE+path}"><meta name="theme-color" content="#28306e"><meta property="og:type" content="website"><meta property="og:title" content="{esc(title)} | Balearic Works"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{BASE+path}"><link rel="icon" type="image/svg+xml" href="/assets/web/simbolo.svg"><link rel="preload" as="font" href="/assets/fonts/figtree-latin-wght-normal.woff2" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/site.css"><script src="/js/site.js" defer></script><script type="application/ld+json">{schema_json}</script></head><body data-preview="{'true' if PREVIEW else 'false'}">{header(active)}{body if raw_main else '<main id="contenido">'+body+'</main>'}{footer()}</body></html>'''
 
 
 def relativize(markup,path):
@@ -341,10 +346,11 @@ def relativize(markup,path):
 def main():
     global PREVIEW
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output',default='preview')
+    parser.add_argument('--output')
+    parser.add_argument('--production',action='store_true',help='Enable indexing and the existing form service; output remains isolated.')
     args=parser.parse_args()
-    PREVIEW=True
-    out=(ROOT/args.output).resolve()
+    PREVIEW=not args.production
+    out=(ROOT/(args.output or ('_site' if args.production else 'preview'))).resolve()
     if out==ROOT or ROOT not in out.parents:
         raise SystemExit('Use a build subdirectory; the live Pages root is never overwritten.')
     out.mkdir(parents=True,exist_ok=True)
@@ -365,12 +371,23 @@ def main():
         target.parent.mkdir(parents=True,exist_ok=True)
         markup=shell(title,description,body,active,path,path.endswith('.html'))
         target.write_text(relativize(markup,path))
-    (out/'robots.txt').write_text('User-agent: *\nDisallow: /\n')
-    (out/'404.html').write_text(relativize(shell('Página no encontrada','Esta página no está disponible.','<section class="state-section"><div class="container"><h1>Página no encontrada.</h1>'+button('Volver al inicio','/')+'</div></section>'),'/404.html'))
+    (out/'robots.txt').write_text('User-agent: *\nDisallow: /\n' if PREVIEW else 'User-agent: *\nAllow: /\n\nSitemap: '+BASE+'/sitemap.xml\n')
+    if not PREVIEW:
+        urls=[path for path,*_ in pages if path not in ['/solicitud-enviada/','/error-envio/']]
+        (out/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+BASE+path+'</loc></url>' for path in urls)+'</urlset>\n')
+        (out/'CNAME').write_text('balearicworks.es\n')
+        (out/'.nojekyll').write_text('')
+    (out/'404.html').write_text(relativize(shell('Página no encontrada','Esta página no está disponible.','<section class="state-section"><div class="container"><h1>Página no encontrada.</h1>'+button('Volver al inicio','/')+'</div></section>',path='/404.html'),'/404.html'))
+    if not PREVIEW:
+        error=(out/'404.html').read_text().replace('href="./','href="/').replace('src="./','src="/')
+        (out/'404.html').write_text(error)
     # A compact, reproducible content reference, with no expiring asset URLs.
     DESIGN_FILE.write_text(json.dumps(USED,ensure_ascii=False,indent=2)+'\n')
-    (out/'revision.html').write_text((ROOT/'src/revision.html').read_text())
-    print(f'{len(pages)} static pages built in {out}; preview only, submissions disabled.')
+    if PREVIEW:
+        (out/'revision.html').write_text((ROOT/'src/revision.html').read_text())
+    elif (out/'revision.html').exists():
+        (out/'revision.html').unlink()
+    print(f'{len(pages)} static pages built in {out}; '+('preview, submissions disabled.' if PREVIEW else 'production, existing form service enabled.'))
 
 
 PREVIEW=True

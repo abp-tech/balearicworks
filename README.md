@@ -1,6 +1,6 @@
-# Balearic Works — propuesta multipágina
+# Balearic Works
 
-Esta rama traslada el diseño aprobado de Figma a una web estática responsive. La implementación nueva está en `src/`, `content/articles/` y `assets/web/`. Los archivos de la landing publicada en la raíz permanecen intactos.
+Web multipágina estática publicada en https://balearicworks.es desde GitHub Pages: rama `main`, carpeta raíz. Los archivos HTML de la raíz y de cada ruta son la salida de publicación; las fuentes están en `src/`, `content/articles/` y `scripts/`.
 
 ## Revisar sin publicar
 
@@ -10,23 +10,25 @@ python3 scripts/check_preview.py
 python3 -m http.server 8790 --bind 127.0.0.1 --directory preview
 ```
 
-Abrir http://127.0.0.1:8790/revision.html. El visor permite seleccionar página y comparar escritorio (1440), tablet (768) y móvil (390). No requiere instalar paquetes ni ejecutar una compilación de JavaScript.
+Abrir http://127.0.0.1:8790/revision.html. Selector de páginas y vistas a 1440, 768 y 390 px. La previsualización no permite indexación ni envíos de formulario. No requiere instalar paquetes.
 
-El generador produce únicamente `preview/`, excluida de Git. No modifica la raíz, `CNAME`, la rama `main` ni la configuración de GitHub Pages. No hay despliegue automático en esta propuesta.
+## Preparar una publicación
 
-La previsualización lleva `noindex, nofollow` y `robots.txt` cerrado. El formulario solo valida: **no envía solicitudes**. Los estados de confirmación y error se pueden revisar desde el visor.
+```sh
+python3 scripts/build_site.py --production
+python3 scripts/check_preview.py --production
+```
+
+Esto genera `_site/` sin modificar por sí solo la raíz ni desplegar. La salida de producción incluye páginas indexables, sitemap, robots, CNAME y .nojekyll. El formulario utiliza la configuración de Web3Forms existente, guardada en `src/form-settings.json`; su access key es un identificador público de cliente, no una credencial de administración.
+
+Solo tras autorizar una publicación se copian los archivos de `_site/` a la raíz del repositorio y se fusiona el cambio en `main`. GitHub Pages despliega esa raíz. No copiar `preview/` a producción. Los directorios de generación están excluidos de Git.
 
 ## Diseño y contenido
 
-- Fuente de diseño: archivo Figma `CQHv1WfVxYL112z4N2g696`, versión de cierre `2433613077570009077`.
-- Inicio, Servicios, cuatro servicios, Empresa, Contacto, listado y dos detalles de artículo; estados auxiliares y páginas legales.
-- Fondo arena en servicios, fuente Figtree local, imágenes aprobadas con sus encuadres de escritorio y móvil.
-- HTML semántico por URL, breadcrumbs y navegación compartida. Sin framework, analítica, mapas incrustados ni servicios externos durante la carga.
-- Imágenes WebP responsive; carga diferida bajo el primer bloque. Los originales grandes y referencias temporales de Figma no forman parte del código distribuido.
-- `src/design.json` conserva el contenido y las propiedades necesarias de los nodos de Figma; `scripts/build_site.py` genera el HTML. `src/site.css` y `src/site.js` contienen presentación e interacción compartidas.
+Diseño aprobado de Figma: archivo `CQHv1WfVxYL112z4N2g696`, cierre `2433613077570009077`. Inicio, Servicios, cuatro detalles, Empresa, Contacto, Artículos, dos guías y estados auxiliares. Imágenes WebP responsive con los encuadres aprobados, Figtree local y navegación semántica. Sin framework, analítica, mapas incrustados ni servicios externos durante la carga.
 
-## Antes de autorizar un despliegue
+El formulario solo se conecta a Web3Forms al enviarlo. Nombre, servicio, municipio, mensaje y consentimiento son obligatorios; teléfono o correo como mínimo. Los errores conservan los datos en pantalla. El servicio de destino y las notificaciones mantienen la configuración de la landing anterior.
 
-Revisar visualmente esta propuesta; cerrar los borradores editoriales y validar los textos legales. Las páginas legales conservan el contenido existente adaptado al nuevo estilo. Después se debe preparar expresamente el envío real del formulario y una compilación de publicación con indexación y sitemap. Esta rama no realiza ese paso.
+Los textos legales se mantienen como fuentes separadas en `src/legal/` para evitar reimportar la salida ya generada. La política de cookies describe esta versión sin analítica. Los dos artículos aprobados para esta publicación están marcados como publicados; la tercera tarjeta indica claramente que su contenido está en preparación.
 
-Ver `docs/REVISION.md` para el alcance de las comprobaciones.
+Ver `docs/PUBLICACION.md` para comprobaciones y recuperación de la landing anterior.
