@@ -32,3 +32,7 @@ El formulario solo se conecta a Web3Forms al enviarlo. Nombre, servicio, municip
 Los textos legales se mantienen como fuentes separadas en `src/legal/` para evitar reimportar la salida ya generada. La política de cookies describe esta versión sin analítica. Los dos artículos aprobados para esta publicación están marcados como publicados; la tercera tarjeta indica claramente que su contenido está en preparación.
 
 Ver `docs/PUBLICACION.md` para comprobaciones y recuperación de la landing anterior.
+
+## Rendimiento y SEO
+
+La optimización conserva el diseño aprobado. Metadatos editoriales en `src/seo.json`, datos estructurados en `scripts/site_metadata.py` y fuentes AVIF alternativas en `src/images.json`. `scripts/prepare_avif.py` es un paso opcional de desarrollo que necesita los originales y Pillow; la compilación normal sigue usando solo Python estándar. Los WebP originales permanecen como alternativa de compatibilidad. Ver `docs/RENDIMIENTO-SEO.md`.

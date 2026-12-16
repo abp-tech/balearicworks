@@ -1,0 +1,30 @@
+{
+  "/servicios/": {
+    "title": "Servicios de reformas en Mallorca",
+    "description": "Reformas, mantenimiento, renovación de hoteles y adecuación de locales en Mallorca. Equipo, medios propios y coordinación de los trabajos."
+  },
+  "/empresa/": {
+    "title": "Equipo y medios propios en Mallorca",
+    "description": "Equipo y medios propios de Balearic Works en Mallorca: albañilería, pintura, acabados, maquinaria y coordinación con colaboradores especializados."
+  },
+  "/contacto/": {"title": "Contacto en Mallorca"},
+  "/articulos/": {"title": "Guías de reformas y mantenimiento en Mallorca"},
+  "/servicios/reformas-integrales-mallorca/": {
+    "title": "Reformas integrales en Mallorca",
+    "description": "Reformas integrales de viviendas y villas en Mallorca: distribución, instalaciones y acabados, con equipo propio y coordinación de los trabajos."
+  },
+  "/servicios/mantenimiento-propiedades-mallorca/": {
+    "title": "Mantenimiento de propiedades en Mallorca",
+    "description": "Revisiones, conservación y reparaciones de viviendas y villas en Mallorca. Actuaciones puntuales y mantenimiento periódico según tu inmueble."
+  },
+  "/servicios/renovacion-hoteles-mallorca/": {
+    "title": "Renovación de hoteles en Mallorca",
+    "description": "Renovación de habitaciones y zonas comunes de hoteles en Mallorca, organizada por fases según el calendario del establecimiento y su equipo técnico."
+  },
+  "/servicios/adecuacion-locales-oficinas-mallorca/": {
+    "title": "Adecuación de locales en Mallorca",
+    "description": "Adecuación de locales y oficinas en Mallorca: distribución, instalaciones y acabados según el proyecto y las necesidades de tu actividad."
+  },
+  "/articulos/ejecucion-reforma-integral-mallorca/": {"title": "Reforma integral en Mallorca: ejecución"},
+  "/articulos/adecuacion-locales-oficinas-mallorca/": {"title": "Cómo adecuar un local en Mallorca"}
+}

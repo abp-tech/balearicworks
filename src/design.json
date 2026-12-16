@@ -230,14 +230,6 @@
       "children": [],
       "images": []
     },
-    "7:137": {
-      "name": "",
-      "tag": "p",
-      "text": "CRITERIO TÉCNICO",
-      "class": "[word-break:break-word] font-['Figtree:Medium'] font-medium leading-[1.35] relative shrink-0 text-[12px] text-[color:var(--bw-navy,#28306e)] tracking-[1.2px] w-[341.333px]",
-      "children": [],
-      "images": []
-    },
     "7:136": {
       "name": "IMAGEN 04 · Detalle técnico · revisión de planos",
       "tag": "div",
@@ -253,19 +245,19 @@
         }
       ]
     },
+    "7:137": {
+      "name": "",
+      "tag": "p",
+      "text": "CRITERIO TÉCNICO",
+      "class": "[word-break:break-word] font-['Figtree:Medium'] font-medium leading-[1.35] relative shrink-0 text-[12px] text-[color:var(--bw-navy,#28306e)] tracking-[1.2px] w-[341.333px]",
+      "children": [],
+      "images": []
+    },
     "7:138": {
       "name": "",
       "tag": "p",
       "text": "Revisar el estado del inmueble y sus necesidades antes de definir los trabajos.",
       "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[341.333px]",
-      "children": [],
-      "images": []
-    },
-    "7:141": {
-      "name": "",
-      "tag": "p",
-      "text": "EQUIPO PROPIO",
-      "class": "[word-break:break-word] font-['Figtree:Medium'] font-medium leading-[1.35] relative shrink-0 text-[12px] text-[color:var(--bw-navy,#28306e)] tracking-[1.2px] w-[341.333px]",
       "children": [],
       "images": []
     },
@@ -284,19 +276,19 @@
         }
       ]
     },
+    "7:141": {
+      "name": "",
+      "tag": "p",
+      "text": "EQUIPO PROPIO",
+      "class": "[word-break:break-word] font-['Figtree:Medium'] font-medium leading-[1.35] relative shrink-0 text-[12px] text-[color:var(--bw-navy,#28306e)] tracking-[1.2px] w-[341.333px]",
+      "children": [],
+      "images": []
+    },
     "7:142": {
       "name": "",
       "tag": "p",
       "text": "Asignar responsabilidades y coordinar los oficios en cada fase de la intervención.",
       "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[341.333px]",
-      "children": [],
-      "images": []
-    },
-    "7:145": {
-      "name": "",
-      "tag": "p",
-      "text": "MEDIOS PROPIOS",
-      "class": "[word-break:break-word] font-['Figtree:Medium'] font-medium leading-[1.35] relative shrink-0 text-[12px] text-[color:var(--bw-navy,#28306e)] tracking-[1.2px] w-[341.333px]",
       "children": [],
       "images": []
     },
@@ -314,6 +306,14 @@
           "class": "absolute h-[199.61%] left-0 max-w-none top-[-99.4%] w-full"
         }
       ]
+    },
+    "7:145": {
+      "name": "",
+      "tag": "p",
+      "text": "MEDIOS PROPIOS",
+      "class": "[word-break:break-word] font-['Figtree:Medium'] font-medium leading-[1.35] relative shrink-0 text-[12px] text-[color:var(--bw-navy,#28306e)] tracking-[1.2px] w-[341.333px]",
+      "children": [],
+      "images": []
     },
     "7:146": {
       "name": "",
