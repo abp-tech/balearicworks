@@ -86,7 +86,7 @@ def footer():
 <nav class="footer-company" aria-label="Balearic Works"><h2 class="footer-label">Balearic Works</h2>{link('Empresa y equipo', '/empresa/')}{link('Solicitar presupuesto', '/contacto/')}{link('Artículos y guías', '/articulos/')}</nav>
 <div class="footer-contact"><h2 class="footer-label">Contacto en Mallorca</h2><address>Carrer Projecte Home, 3<br>07007 Palma, Illes Balears</address>{link(PHONE, 'tel:+34621210483')}<p class="small">L–V · 09:00–21:00<br>Sábado · 09:00–15:00</p>{link('Contactar con el equipo', '/contacto/')}</div></div>
 <div class="sustainability"><h2>Diseño web sostenible</h2><p>Diseñada con criterios de sencillez y eficiencia para reducir los datos transferidos y el consumo de recursos. Mediremos su impacto cuando la web esté publicada.</p></div>
-<div class="footer-bottom"><p>© 2026 Balearic Works</p><nav aria-label="Información legal">{legal_links()}</nav><span class="design-credit">Site by <img src="/assets/web/credito-digital.svg" width="48.75" height="16.251" alt="Digitall"></span></div></div></footer>'''
+<div class="footer-bottom"><p>© 2026 Balearic Works</p><nav aria-label="Información legal">{legal_links()}</nav><a class="design-credit" href="https://www.digitallestudi.com/">Site by <img src="/assets/web/credito-digital.svg" width="48.75" height="16.251" alt="Digitall"></a></div></div></footer>'''
 
 
 def crop_style(image):
