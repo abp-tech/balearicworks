@@ -10,12 +10,15 @@ import json
 import re
 import shutil
 from pathlib import Path
+from site_metadata import page_metadata
 
 ROOT = Path(__file__).resolve().parents[1]
 DESIGN_FILE = ROOT / 'src' / 'design.json'
 DESIGN = json.loads((DESIGN_FILE if DESIGN_FILE.exists() else ROOT / 'src/figma-content.json').read_text())
 IMAGES = json.loads((ROOT / 'src/images.json').read_text())
 USED = {}
+SEO = json.loads((ROOT/'src/seo.json').read_text())
+ARTICLES = []
 BASE = 'https://balearicworks.es'
 FORM_SETTINGS = json.loads((ROOT / 'src/form-settings.json').read_text())
 PHONE = '+34 621 210 483'
@@ -102,7 +105,7 @@ def crop_style(image):
     return dict({'h': '100%', 'y': '0%', 'x': '0%', 'w': '100%'}, **values)
 
 
-def photo(page, key, alt, cls='', mobile=None, sizes='(min-width: 960px) 42vw, calc(100vw - 48px)', priority=False):
+def photo(page, key, alt, cls='', mobile=None, sizes='(min-width: 1440px) 616px, (min-width: 960px) 42vw, (min-width: 600px) calc((100vw - 120px) / 2), calc(100vw - 48px)', priority=False):
     data = node(page, key)
     image = data['images'][0]
     dfile = image['file']
@@ -113,9 +116,17 @@ def photo(page, key, alt, cls='', mobile=None, sizes='(min-width: 960px) 42vw, c
     variants = IMAGES[dfile]['variants']
     src = variants[min(2, len(variants) - 1)]['src']
     srcset = ', '.join(f'{v["src"]} {v["width"]}w' for v in variants)
-    source = ''
-    if mfile != dfile:
-        source = '<source media="(max-width: 959px)" srcset="' + ', '.join(f'{v["src"]} {v["width"]}w' for v in IMAGES[mfile]['variants']) + '" sizes="calc(100vw - 48px)">'
+    def responsive_source(file, variants_key, media=''):
+        candidates=IMAGES[file].get(variants_key,[])
+        if not candidates:return ''
+        mime='image/avif' if variants_key=='avif_variants' else 'image/webp'
+        attr=' media="'+media+'"' if media else ''
+        image_sizes='calc(100vw - 48px)' if media else sizes
+        return '<source type="'+mime+'"'+attr+' srcset="'+', '.join(f'{v["src"]} {v["width"]}w' for v in candidates)+'" sizes="'+image_sizes+'">'
+    source=''
+    if mfile!=dfile:
+        source+=responsive_source(mfile,'avif_variants','(max-width: 959px)')+responsive_source(mfile,'variants','(max-width: 959px)')
+    source+=responsive_source(dfile,'avif_variants')
     info = IMAGES[dfile]
     priority_attr = ' fetchpriority="high"' if priority else ''
     return f'<figure class="media {cls}" style="{style}" data-figma="{esc(key)}"><picture>{source}<img src="{src}" srcset="{srcset}" sizes="{sizes}" width="{info["width"]}" height="{info["height"]}" alt="{esc(alt)}" loading="{"eager" if priority else "lazy"}" decoding="async"{priority_attr}></picture></figure>'
@@ -188,7 +199,7 @@ def home(articles):
     result+=editorial('01 / Servicios','<h2>'+t(page,'7:109')+'</h2>'+service_rows(True)+link('Ver todos los servicios ↗','/servicios/'),'sand','servicios')
     cards=[]
     for image,mimage,title,desc in [('7:136','7:260','7:137','7:138'),('7:140','7:264','7:141','7:142'),('7:144','7:268','7:145','7:146')]:
-        cards.append('<div>'+photo(page,image,text(page,title),'capacity-image',mobile=('7:204',mimage),sizes='(min-width: 960px) 26vw, calc(100vw - 48px)')+'<h3 class="eyebrow">'+t(page,title)+'</h3><p>'+t(page,desc)+'</p></div>')
+        cards.append('<div>'+photo(page,image,{'7:136':'Técnico revisando planos para planificar los trabajos','7:140':'Fachada de un edificio con andamios','7:144':'Grúa araña realizando una maniobra en un patio de obra'}[image],'capacity-image',mobile=('7:204',mimage),sizes='(min-width: 1440px) 342px, (min-width: 1280px) calc((100vw - 416px) / 3), (min-width: 960px) calc((100vw - 364px) / 3), (min-width: 600px) calc((100vw - 112px) / 2), calc(100vw - 48px)')+'<h3 class="eyebrow">'+t(page,title)+'</h3><p>'+t(page,desc)+'</p></div>')
     content='<h2>'+t(page,'7:133')+'</h2><div class="three-columns capacity-cards">'+''.join(cards)+'</div><div class="company-intro"><h2>'+t(page,'7:149')+'</h2><p>'+t(page,'7:150')+'</p>'+link('Conocer la empresa ↗','/empresa/')+'</div>'
     result+=editorial('02 / Capacidad',content)
     faq=pairs(page,[('7:162','7:163'),('7:167','7:168'),('7:172','7:173'),('7:177','7:178'),('187:2344','187:2345')],'home-questions')
@@ -267,15 +278,16 @@ def article_url(a):
 
 
 def article_cards(articles,home_page=False):
+    thumb_sizes='(min-width: 1440px) 342px, (min-width: 1280px) calc((100vw - 416px) / 3), (min-width: 960px) calc((100vw - 364px) / 3), (min-width: 600px) calc((100vw - 112px) / 2), calc(100vw - 48px)' if home_page else '(min-width: 1440px) 422px, (min-width: 960px) calc((100vw - 176px) / 3), (min-width: 600px) calc((100vw - 112px) / 2), calc(100vw - 48px)'
     cards=[]
     for i,a in enumerate(articles):
         index_page='129:2437'
         key=['I228:2220;145:2190','I228:2229;145:2190'][i]
         mkey=['I228:2271;145:2190','I228:2280;145:2190'][i]
-        img=photo(index_page,key,a['image']['alt'],'article-thumbnail',mobile=('129:2463',mkey),sizes='(min-width: 960px) 30vw, calc(100vw - 48px)')
+        img=photo(index_page,key,a['image']['alt'],'article-thumbnail',mobile=('129:2463',mkey),sizes=thumb_sizes)
         cards.append('<article class="article-card">'+link(img,article_url(a),'image-link',aria_label=a['title'])+'<p class="eyebrow">'+esc(a['category'])+'</p><h3>'+link(esc(a['title']),article_url(a))+'</h3><p>'+esc(a['summary'])+'</p><p class="small muted">Guía práctica</p><p class="small muted">3 min de lectura</p></article>')
     if True:  # Keep the approved third column as a clearly labelled upcoming guide.
-        img=photo('129:2437','I228:2238;145:2190','Detalle del inmueble: conservación y mantenimiento','article-thumbnail',mobile=('129:2463','I228:2289;145:2190'),sizes='(min-width: 960px) 30vw, calc(100vw - 48px)')
+        img=photo('129:2437','I228:2238;145:2190','Detalle del inmueble: conservación y mantenimiento','article-thumbnail',mobile=('129:2463','I228:2289;145:2190'),sizes=thumb_sizes)
         cards.append('<article class="article-card article-card--upcoming">'+img+'<p class="eyebrow">Mantenimiento</p><h3>Qué revisar en el mantenimiento de una vivienda en Mallorca</h3><p>Cómo reunir incidencias y preparar una primera revisión del inmueble.</p><p class="small muted">Próximamente · Artículo en preparación</p></article>')
     return '<div class="three-columns article-grid">'+''.join(cards)+'</div>'
 
@@ -291,7 +303,7 @@ def article_detail(a,articles):
     local=a['service']=='locales'
     p='129:2523' if local else '129:2480'
     m='129:2549' if local else '129:2506'
-    cover=photo(p,'137:2234' if local else '229:2205',a['image']['alt'],'article-cover',mobile=(m,'137:2246' if local else '229:2207'),sizes='(min-width: 960px) calc(100vw - 128px), calc(100vw - 48px)',priority=True)
+    cover=photo(p,'137:2234' if local else '229:2205',a['image']['alt'],'article-cover',mobile=(m,'137:2246' if local else '229:2207'),sizes='(min-width: 1440px) 1312px, (min-width: 960px) calc(100vw - 128px), calc(100vw - 48px)',priority=True)
     category=esc(a['category'])+' / Mallorca'
     head='<section class="article-shell"><div class="container"><div class="article-header">'+breadcrumbs([('Artículos','/articulos/'),('Locales y oficinas' if local else 'Reforma integral',None)])+'<p class="eyebrow">'+category+'</p><h1>'+esc(a['title'])+'</h1><p class="intro">'+esc(a['summary'])+'</p><p class="small muted">Por Balearic Works · 3 min de lectura<br>Guía práctica</p>'+cover+'<p class="small muted">'+t(p,'137:2235' if local else '137:2216')+'</p></div>'
     toc='<nav class="article-toc" aria-label="En este artículo"><p class="eyebrow">En este artículo</p>'+''.join(link(esc(s['title']),'#'+s['id']) for s in a['sections'])+'</nav>'
@@ -331,9 +343,10 @@ def state_page(success):
 
 def shell(title,description,body,active='',path='/',raw_main=False):
     schema={'@context':'https://schema.org','@type':'HomeAndConstructionBusiness','@id':BASE+'/#empresa','name':'Balearic Works','url':BASE+'/','telephone':'+34621210483','email':'info@balearicworks.es','areaServed':{'@type':'Place','name':'Mallorca'},'address':{'@type':'PostalAddress','streetAddress':'Carrer Projecte Home, 3','postalCode':'07007','addressLocality':'Palma','addressRegion':'Illes Balears','addressCountry':'ES'}}
-    schema_json=json.dumps(schema,ensure_ascii=False).replace('</','<\\/')
+    title,description,schema,share=page_metadata(path,title,description,body,schema,SERVICES,ARTICLES,IMAGES,SEO,BASE)
+    schema_json=json.dumps(schema,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     robots='noindex,nofollow' if PREVIEW else ('noindex,follow' if path in ['/solicitud-enviada/','/error-envio/','/404.html'] else 'index,follow')
-    return f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)} | Balearic Works</title><meta name="description" content="{esc(description)}"><meta name="robots" content="{robots}"><link rel="canonical" href="{BASE+path}"><meta name="theme-color" content="#28306e"><meta property="og:type" content="website"><meta property="og:title" content="{esc(title)} | Balearic Works"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{BASE+path}"><link rel="icon" type="image/svg+xml" href="/assets/web/simbolo.svg"><link rel="preload" as="font" href="/assets/fonts/figtree-latin-wght-normal.woff2" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/site.css"><script src="/js/site.js" defer></script><script type="application/ld+json">{schema_json}</script></head><body data-preview="{'true' if PREVIEW else 'false'}">{header(active)}{body if raw_main else '<main id="contenido">'+body+'</main>'}{footer()}</body></html>'''
+    return f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)} | Balearic Works</title><meta name="description" content="{esc(description)}"><meta name="robots" content="{robots}"><link rel="canonical" href="{BASE+path}"><meta name="theme-color" content="#28306e">{share}<link rel="icon" type="image/svg+xml" href="/assets/web/simbolo.svg"><link rel="preload" as="font" href="/assets/fonts/figtree-latin-wght-normal.woff2" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/site.css"><script src="/js/site.js" defer></script><script type="application/ld+json">{schema_json}</script></head><body data-preview="{'true' if PREVIEW else 'false'}">{header(active)}{body if raw_main else '<main id="contenido">'+body+'</main>'}{footer()}</body></html>'''
 
 
 def relativize(markup,path):
@@ -344,7 +357,7 @@ def relativize(markup,path):
 
 
 def main():
-    global PREVIEW
+    global PREVIEW, ARTICLES
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output')
     parser.add_argument('--production',action='store_true',help='Enable indexing and the existing form service; output remains isolated.')
@@ -360,6 +373,7 @@ def main():
     shutil.copyfile(ROOT/'src/site.css',out/'css/site.css')
     shutil.copyfile(ROOT/'src/site.js',out/'js/site.js')
     articles=[json.loads((ROOT/'content/articles'/name).read_text()) for name in ['adecuacion-locales-oficinas-mallorca.json','ejecucion-reforma-integral-mallorca.json']]
+    ARTICLES=articles
     pages=[('/', 'Reformas y mantenimiento en Mallorca','Equipo y medios propios para reformas y mantenimiento de viviendas, villas y espacios profesionales en Mallorca.',home(articles),''),('/servicios/','Servicios de reformas y mantenimiento en Mallorca','Cuatro líneas de trabajo para viviendas, propiedades, hoteles, locales y oficinas en Mallorca.',services(),'Servicios'),('/empresa/','Equipo y medios propios para ejecutar tu obra en Mallorca','Conoce los oficios propios, los colaboradores y los medios técnicos de Balearic Works en Mallorca.',company(),'Empresa'),('/contacto/','Contacta con Balearic Works en Mallorca','Cuéntanos qué necesitas reformar o mantener en Mallorca. Contacto por teléfono, WhatsApp o formulario.',contact(),'Contacto'),('/articulos/','Artículos sobre reformas y mantenimiento en Mallorca','Guías para preparar una intervención y entender cómo se ejecutan los trabajos en tu inmueble.',article_index(articles),'Artículos')]
     for s in SERVICES:pages.append((service_url(s),text(s['page'],s['title']).replace('\n',' '),text(s['page'],s['intro']),service_detail(s),'Servicios'))
     for a in articles:pages.append((article_url(a),a['title'],a['description'],article_detail(a,articles),'Artículos'))
