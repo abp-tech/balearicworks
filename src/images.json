@@ -1,0 +1,416 @@
+{
+  "b7bb0b7925a70d01.png": {
+    "name": "obra-mallorca",
+    "width": 4000,
+    "height": 2250,
+    "variants": [
+      {
+        "src": "/assets/web/obra-mallorca-320.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 21178
+      },
+      {
+        "src": "/assets/web/obra-mallorca-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 45132
+      },
+      {
+        "src": "/assets/web/obra-mallorca-768.webp",
+        "width": 768,
+        "height": 432,
+        "bytes": 110584
+      },
+      {
+        "src": "/assets/web/obra-mallorca-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 289980
+      },
+      {
+        "src": "/assets/web/obra-mallorca-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 439096
+      }
+    ]
+  },
+  "74c8b5d75241cf4b.png": {
+    "name": "reformas-viviendas",
+    "width": 1536,
+    "height": 2048,
+    "variants": [
+      {
+        "src": "/assets/web/reformas-viviendas-320.webp",
+        "width": 320,
+        "height": 427,
+        "bytes": 23682
+      },
+      {
+        "src": "/assets/web/reformas-viviendas-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 49858
+      },
+      {
+        "src": "/assets/web/reformas-viviendas-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 120692
+      },
+      {
+        "src": "/assets/web/reformas-viviendas-1280.webp",
+        "width": 1280,
+        "height": 1707,
+        "bytes": 293822
+      },
+      {
+        "src": "/assets/web/reformas-viviendas-1536.webp",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 381022
+      }
+    ]
+  },
+  "ecfb28b92930b086.png": {
+    "name": "mantenimiento-propiedades",
+    "width": 864,
+    "height": 1536,
+    "variants": [
+      {
+        "src": "/assets/web/mantenimiento-propiedades-320.webp",
+        "width": 320,
+        "height": 569,
+        "bytes": 12916
+      },
+      {
+        "src": "/assets/web/mantenimiento-propiedades-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 27500
+      },
+      {
+        "src": "/assets/web/mantenimiento-propiedades-768.webp",
+        "width": 768,
+        "height": 1365,
+        "bytes": 65022
+      },
+      {
+        "src": "/assets/web/mantenimiento-propiedades-864.webp",
+        "width": 864,
+        "height": 1536,
+        "bytes": 80096
+      }
+    ]
+  },
+  "5afff9f8584c941c.png": {
+    "name": "mantenimiento-mobile",
+    "width": 900,
+    "height": 1600,
+    "variants": [
+      {
+        "src": "/assets/web/mantenimiento-mobile-320.webp",
+        "width": 320,
+        "height": 569,
+        "bytes": 10988
+      },
+      {
+        "src": "/assets/web/mantenimiento-mobile-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 20778
+      },
+      {
+        "src": "/assets/web/mantenimiento-mobile-768.webp",
+        "width": 768,
+        "height": 1365,
+        "bytes": 39990
+      },
+      {
+        "src": "/assets/web/mantenimiento-mobile-900.webp",
+        "width": 900,
+        "height": 1600,
+        "bytes": 52072
+      }
+    ]
+  },
+  "bded0cb547afef57.png": {
+    "name": "renovacion-hoteles",
+    "width": 3280,
+    "height": 1472,
+    "variants": [
+      {
+        "src": "/assets/web/renovacion-hoteles-320.webp",
+        "width": 320,
+        "height": 144,
+        "bytes": 6468
+      },
+      {
+        "src": "/assets/web/renovacion-hoteles-480.webp",
+        "width": 480,
+        "height": 215,
+        "bytes": 12194
+      },
+      {
+        "src": "/assets/web/renovacion-hoteles-768.webp",
+        "width": 768,
+        "height": 345,
+        "bytes": 23750
+      },
+      {
+        "src": "/assets/web/renovacion-hoteles-1280.webp",
+        "width": 1280,
+        "height": 574,
+        "bytes": 45830
+      },
+      {
+        "src": "/assets/web/renovacion-hoteles-1600.webp",
+        "width": 1600,
+        "height": 718,
+        "bytes": 60472
+      }
+    ]
+  },
+  "f953c33a3a4ae8d9.png": {
+    "name": "local-antes",
+    "width": 1199,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/web/local-antes-320.webp",
+        "width": 320,
+        "height": 240,
+        "bytes": 11434
+      },
+      {
+        "src": "/assets/web/local-antes-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 21182
+      },
+      {
+        "src": "/assets/web/local-antes-768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 40632
+      },
+      {
+        "src": "/assets/web/local-antes-1199.webp",
+        "width": 1199,
+        "height": 900,
+        "bytes": 71344
+      }
+    ]
+  },
+  "989e8c3151cb1b29.png": {
+    "name": "revision-planos",
+    "width": 1120,
+    "height": 1176,
+    "variants": [
+      {
+        "src": "/assets/web/revision-planos-320.webp",
+        "width": 320,
+        "height": 336,
+        "bytes": 5692
+      },
+      {
+        "src": "/assets/web/revision-planos-480.webp",
+        "width": 480,
+        "height": 504,
+        "bytes": 9438
+      },
+      {
+        "src": "/assets/web/revision-planos-768.webp",
+        "width": 768,
+        "height": 806,
+        "bytes": 16860
+      },
+      {
+        "src": "/assets/web/revision-planos-1120.webp",
+        "width": 1120,
+        "height": 1176,
+        "bytes": 26258
+      }
+    ]
+  },
+  "a40dc2a929bc9403.png": {
+    "name": "fachada-andamios",
+    "width": 2560,
+    "height": 1707,
+    "variants": [
+      {
+        "src": "/assets/web/fachada-andamios-320.webp",
+        "width": 320,
+        "height": 213,
+        "bytes": 18348
+      },
+      {
+        "src": "/assets/web/fachada-andamios-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 37308
+      },
+      {
+        "src": "/assets/web/fachada-andamios-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 81286
+      },
+      {
+        "src": "/assets/web/fachada-andamios-1280.webp",
+        "width": 1280,
+        "height": 854,
+        "bytes": 188232
+      },
+      {
+        "src": "/assets/web/fachada-andamios-1600.webp",
+        "width": 1600,
+        "height": 1067,
+        "bytes": 259890
+      }
+    ]
+  },
+  "e70d94a35e9b10e9.png": {
+    "name": "grua-arana",
+    "width": 1536,
+    "height": 2048,
+    "variants": [
+      {
+        "src": "/assets/web/grua-arana-320.webp",
+        "width": 320,
+        "height": 427,
+        "bytes": 37854
+      },
+      {
+        "src": "/assets/web/grua-arana-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 80160
+      },
+      {
+        "src": "/assets/web/grua-arana-768.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 191352
+      },
+      {
+        "src": "/assets/web/grua-arana-1280.webp",
+        "width": 1280,
+        "height": 1707,
+        "bytes": 423090
+      },
+      {
+        "src": "/assets/web/grua-arana-1536.webp",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 551068
+      }
+    ]
+  },
+  "a0e9217931aebe32.png": {
+    "name": "planificacion",
+    "width": 1056,
+    "height": 320,
+    "variants": [
+      {
+        "src": "/assets/web/planificacion-320.webp",
+        "width": 320,
+        "height": 97,
+        "bytes": 3218
+      },
+      {
+        "src": "/assets/web/planificacion-480.webp",
+        "width": 480,
+        "height": 145,
+        "bytes": 5020
+      },
+      {
+        "src": "/assets/web/planificacion-768.webp",
+        "width": 768,
+        "height": 233,
+        "bytes": 8784
+      },
+      {
+        "src": "/assets/web/planificacion-1056.webp",
+        "width": 1056,
+        "height": 320,
+        "bytes": 12842
+      }
+    ]
+  },
+  "d4856a00ee5612a8.png": {
+    "name": "local-terminado",
+    "width": 4096,
+    "height": 2732,
+    "variants": [
+      {
+        "src": "/assets/web/local-terminado-320.webp",
+        "width": 320,
+        "height": 213,
+        "bytes": 6042
+      },
+      {
+        "src": "/assets/web/local-terminado-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 11140
+      },
+      {
+        "src": "/assets/web/local-terminado-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 23030
+      },
+      {
+        "src": "/assets/web/local-terminado-1280.webp",
+        "width": 1280,
+        "height": 854,
+        "bytes": 50678
+      },
+      {
+        "src": "/assets/web/local-terminado-1600.webp",
+        "width": 1600,
+        "height": 1067,
+        "bytes": 69890
+      }
+    ]
+  },
+  "83c348979ce898c5.png": {
+    "name": "replanteo-robotizado",
+    "width": 3872,
+    "height": 2592,
+    "variants": [
+      {
+        "src": "/assets/web/replanteo-robotizado-320.webp",
+        "width": 320,
+        "height": 214,
+        "bytes": 8030
+      },
+      {
+        "src": "/assets/web/replanteo-robotizado-480.webp",
+        "width": 480,
+        "height": 321,
+        "bytes": 16428
+      },
+      {
+        "src": "/assets/web/replanteo-robotizado-768.webp",
+        "width": 768,
+        "height": 514,
+        "bytes": 38668
+      },
+      {
+        "src": "/assets/web/replanteo-robotizado-1280.webp",
+        "width": 1280,
+        "height": 857,
+        "bytes": 109762
+      },
+      {
+        "src": "/assets/web/replanteo-robotizado-1600.webp",
+        "width": 1600,
+        "height": 1071,
+        "bytes": 180594
+      }
+    ]
+  }
+}

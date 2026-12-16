@@ -1,0 +1,10 @@
+preview/
+design-reference/
+assets/figma-originals/
+src/figma-content.json
+__pycache__/
+*.pyc
+docs/*.png
+.DS_Store
+
+_site/

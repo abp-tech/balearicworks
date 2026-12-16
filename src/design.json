@@ -1,0 +1,2602 @@
+{
+  "7:71": {
+    "7:102": {
+      "name": "IMAGEN 01 · Equipo y medios en el entorno de trabajo",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[446px] items-start justify-center p-[20px] relative shrink-0 w-[616px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "b7bb0b7925a70d01.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "7:93": {
+      "name": "",
+      "tag": "p",
+      "text": "REFORMAS INTEGRALES / MANTENIMIENTO",
+      "class": "[word-break:break-word] font-['Figtree:Medium'] font-medium leading-[1.35] relative shrink-0 text-[12px] text-[color:var(--bw-muted,#565b67)] tracking-[1.2px] w-[1312px]",
+      "children": [],
+      "images": []
+    },
+    "7:94": {
+      "name": "",
+      "tag": "div",
+      "text": "Reformas y mantenimiento\nen Mallorca.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[82px] text-[color:var(--bw-navy,#28306e)] w-[1312px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:97": {
+      "name": "",
+      "tag": "p",
+      "text": "EJECUCIÓN CON CRITERIO",
+      "class": "font-['Figtree:Medium'] font-medium leading-[1.35] relative shrink-0 text-[12px] text-[color:var(--bw-muted,#565b67)] tracking-[1.2px] w-[648px]",
+      "children": [],
+      "images": []
+    },
+    "7:98": {
+      "name": "",
+      "tag": "p",
+      "text": "En Balearic Works renovamos y conservamos viviendas, villas y espacios profesionales, con equipo y medios propios.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[1.4] relative shrink-0 text-[23px] text-[color:var(--bw-ink,#1f232b)] w-[648px]",
+      "children": [],
+      "images": []
+    },
+    "7:103": {
+      "name": "",
+      "tag": "p",
+      "text": "VIVIENDAS · PROPIEDADES · ESPACIOS PROFESIONALES",
+      "class": "[word-break:break-word] font-['Figtree:Medium'] font-medium leading-[1.35] relative shrink-0 text-[12px] text-[color:var(--bw-muted,#565b67)] tracking-[1.2px] w-[1312px]",
+      "children": [],
+      "images": []
+    },
+    "7:109": {
+      "name": "",
+      "tag": "p",
+      "text": "Reformas y mantenimiento en Mallorca.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.15] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "182:2401": {
+      "name": "",
+      "tag": "a",
+      "text": "Ver reformas integrales ↗",
+      "class": "[word-break:break-word] block cursor-pointer flex-[1_0_0] font-['Figtree:Regular'] font-normal leading-[0] min-w-px relative text-[18px] text-[color:var(--bw-navy,#28306e)]",
+      "children": [
+        null
+      ],
+      "images": []
+    },
+    "169:2368": {
+      "name": "Imagen · Reformas de viviendas y villas",
+      "tag": "div",
+      "text": "",
+      "class": "border-[0.233px] border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col items-start justify-center p-[4.667px] relative shrink-0 size-[224px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "74c8b5d75241cf4b.png",
+          "class": "absolute h-[133.34%] left-0 max-w-none top-[0.04%] w-full"
+        }
+      ]
+    },
+    "169:2370": {
+      "name": "",
+      "tag": "p",
+      "text": "Reformas de viviendas y villas",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.15] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-full",
+      "children": [],
+      "images": []
+    },
+    "169:2371": {
+      "name": "",
+      "tag": "p",
+      "text": "Reformas integrales de viviendas y villas: distribución, instalaciones y acabados según el estado del inmueble.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-full",
+      "children": [],
+      "images": []
+    },
+    "182:2405": {
+      "name": "",
+      "tag": "a",
+      "text": "Ver mantenimiento ↗",
+      "class": "[word-break:break-word] block cursor-pointer flex-[1_0_0] font-['Figtree:Regular'] font-normal leading-[0] min-w-px relative text-[18px] text-[color:var(--bw-navy,#28306e)]",
+      "children": [
+        null
+      ],
+      "images": []
+    },
+    "180:2375": {
+      "name": "Imagen · Mantenimiento de propiedades",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col items-start justify-center p-[20px] relative shrink-0 size-[224px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "ecfb28b92930b086.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "7:123": {
+      "name": "",
+      "tag": "p",
+      "text": "Mantenimiento de propiedades",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.15] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-full",
+      "children": [],
+      "images": []
+    },
+    "7:124": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisiones, conservación y reparaciones para atender el desgaste y las necesidades de cada propiedad.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-full",
+      "children": [],
+      "images": []
+    },
+    "182:2409": {
+      "name": "",
+      "tag": "a",
+      "text": "Ver renovación de hoteles ↗",
+      "class": "[word-break:break-word] block cursor-pointer flex-[1_0_0] font-['Figtree:Regular'] font-normal leading-[0] min-w-px relative text-[18px] text-[color:var(--bw-navy,#28306e)]",
+      "children": [
+        null
+      ],
+      "images": []
+    },
+    "180:2377": {
+      "name": "Imagen · Renovación de hoteles",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col items-start justify-center p-[20px] relative shrink-0 size-[224px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "bded0cb547afef57.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "145:2151": {
+      "name": "",
+      "tag": "p",
+      "text": "Renovación de hoteles",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[51px] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-full",
+      "children": [],
+      "images": []
+    },
+    "145:2152": {
+      "name": "",
+      "tag": "p",
+      "text": "Renovación de habitaciones y zonas comunes, con fases adaptadas al calendario del establecimiento.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-full",
+      "children": [],
+      "images": []
+    },
+    "182:2413": {
+      "name": "",
+      "tag": "a",
+      "text": "Ver locales y oficinas ↗",
+      "class": "[word-break:break-word] block cursor-pointer flex-[1_0_0] font-['Figtree:Regular'] font-normal leading-[0] min-w-px relative text-[18px] text-[color:var(--bw-navy,#28306e)]",
+      "children": [
+        null
+      ],
+      "images": []
+    },
+    "180:2379": {
+      "name": "Imagen · Adecuación de locales y oficinas",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col items-start justify-center p-[20px] relative shrink-0 size-[224px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "f953c33a3a4ae8d9.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "145:2159": {
+      "name": "",
+      "tag": "p",
+      "text": "Adecuación de locales y oficinas",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[51px] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-full",
+      "children": [],
+      "images": []
+    },
+    "145:2160": {
+      "name": "",
+      "tag": "p",
+      "text": "Distribución, instalaciones y acabados al servicio de la actividad y de la imagen de la marca.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-full",
+      "children": [],
+      "images": []
+    },
+    "7:137": {
+      "name": "",
+      "tag": "p",
+      "text": "CRITERIO TÉCNICO",
+      "class": "[word-break:break-word] font-['Figtree:Medium'] font-medium leading-[1.35] relative shrink-0 text-[12px] text-[color:var(--bw-navy,#28306e)] tracking-[1.2px] w-[341.333px]",
+      "children": [],
+      "images": []
+    },
+    "7:136": {
+      "name": "IMAGEN 04 · Detalle técnico · revisión de planos",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[228px] items-start justify-center p-[20px] relative shrink-0 w-[341.333px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "989e8c3151cb1b29.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "7:138": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisar el estado del inmueble y sus necesidades antes de definir los trabajos.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[341.333px]",
+      "children": [],
+      "images": []
+    },
+    "7:141": {
+      "name": "",
+      "tag": "p",
+      "text": "EQUIPO PROPIO",
+      "class": "[word-break:break-word] font-['Figtree:Medium'] font-medium leading-[1.35] relative shrink-0 text-[12px] text-[color:var(--bw-navy,#28306e)] tracking-[1.2px] w-[341.333px]",
+      "children": [],
+      "images": []
+    },
+    "7:140": {
+      "name": "IMAGEN 05 · Personas del equipo · retrato natural",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[228px] items-start justify-center p-[20px] relative shrink-0 w-[341.333px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "a40dc2a929bc9403.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "7:142": {
+      "name": "",
+      "tag": "p",
+      "text": "Asignar responsabilidades y coordinar los oficios en cada fase de la intervención.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[341.333px]",
+      "children": [],
+      "images": []
+    },
+    "7:145": {
+      "name": "",
+      "tag": "p",
+      "text": "MEDIOS PROPIOS",
+      "class": "[word-break:break-word] font-['Figtree:Medium'] font-medium leading-[1.35] relative shrink-0 text-[12px] text-[color:var(--bw-navy,#28306e)] tracking-[1.2px] w-[341.333px]",
+      "children": [],
+      "images": []
+    },
+    "7:144": {
+      "name": "IMAGEN 06 · Herramientas y equipos propios",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[228px] items-start justify-center p-[20px] relative shrink-0 w-[341.333px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "e70d94a35e9b10e9.png",
+          "class": "absolute h-[199.61%] left-0 max-w-none top-[-99.4%] w-full"
+        }
+      ]
+    },
+    "7:146": {
+      "name": "",
+      "tag": "p",
+      "text": "Preparar las herramientas y los equipos propios que necesita cada intervención.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[341.333px]",
+      "children": [],
+      "images": []
+    },
+    "7:133": {
+      "name": "",
+      "tag": "div",
+      "text": "Personas y recursos.\nTrabajo coordinado.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:149": {
+      "name": "",
+      "tag": "div",
+      "text": "La confianza empieza por saber\ncon quién trabajas.",
+      "class": "leading-[0] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:150": {
+      "name": "",
+      "tag": "p",
+      "text": "Conoce al equipo, los medios propios y nuestra forma de trabajar.",
+      "class": "leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:162": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Qué necesitáis para valorar mi solicitud?",
+      "class": "leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[400px]",
+      "children": [],
+      "images": []
+    },
+    "7:163": {
+      "name": "",
+      "tag": "p",
+      "text": "El municipio, el tipo de inmueble y una breve descripción del trabajo. Si tienes fotografías o planos, concretaremos cómo compartirlos.",
+      "class": "leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-muted,#565b67)] w-[640px]",
+      "children": [],
+      "images": []
+    },
+    "7:167": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Trabajáis en toda Mallorca?",
+      "class": "leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[400px]",
+      "children": [],
+      "images": []
+    },
+    "7:168": {
+      "name": "",
+      "tag": "p",
+      "text": "Trabajamos en Mallorca. Confirmamos la disponibilidad y las condiciones de acceso según la ubicación y la intervención.",
+      "class": "leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-muted,#565b67)] w-[640px]",
+      "children": [],
+      "images": []
+    },
+    "7:172": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Cómo se define el alcance del trabajo?",
+      "class": "leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[400px]",
+      "children": [],
+      "images": []
+    },
+    "7:173": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisamos la información y valoramos si hace falta visitar el inmueble. Después concretamos los trabajos, materiales y fases de ejecución.",
+      "class": "leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-muted,#565b67)] w-[640px]",
+      "children": [],
+      "images": []
+    },
+    "7:177": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Cómo organizáis la ejecución?",
+      "class": "leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[400px]",
+      "children": [],
+      "images": []
+    },
+    "7:178": {
+      "name": "",
+      "tag": "p",
+      "text": "Coordinamos los oficios, los recursos y el acceso al inmueble según la planificación acordada.",
+      "class": "leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-muted,#565b67)] w-[640px]",
+      "children": [],
+      "images": []
+    },
+    "187:2344": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Qué sucede al finalizar?",
+      "class": "leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[400px]",
+      "children": [],
+      "images": []
+    },
+    "187:2345": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisamos los trabajos y los detalles pendientes antes de la entrega.",
+      "class": "leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-muted,#565b67)] w-[640px]",
+      "children": [],
+      "images": []
+    },
+    "7:157": {
+      "name": "",
+      "tag": "div",
+      "text": "Qué necesitas saber\nantes de empezar.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[848px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:158": {
+      "name": "Imagen secundaria · Planificación y coordinación",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[120px] items-start justify-center p-[20px] relative shrink-0 w-[216px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "a0e9217931aebe32.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "130:2079": {
+      "name": "",
+      "tag": "p",
+      "text": "Guías de reformas y mantenimiento.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[51px] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:198": {
+      "name": "",
+      "tag": "p",
+      "text": "Cuéntanos qué quieres reformar o mantener en Mallorca. Te ayudamos a definir el siguiente paso.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[32px] min-w-full relative shrink-0 text-[23px] text-[color:var(--bw-white,white)] w-[min-content]",
+      "children": [],
+      "images": []
+    }
+  },
+  "7:204": {
+    "7:226": {
+      "name": "IMAGEN 01 · Equipo en su entorno de trabajo",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[228px] items-start justify-center p-[20px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "b7bb0b7925a70d01.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "185:2341": {
+      "name": "Imagen · Reformas de viviendas y villas",
+      "tag": "div",
+      "text": "",
+      "class": "border-[0.233px] border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[208px] items-start justify-center p-[4.667px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "74c8b5d75241cf4b.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "185:2342": {
+      "name": "Imagen · Mantenimiento de propiedades",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[208px] items-start justify-center p-[20px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "5afff9f8584c941c.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "185:2343": {
+      "name": "Imagen · Renovación de hoteles",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[208px] items-start justify-center p-[20px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "bded0cb547afef57.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "185:2344": {
+      "name": "Imagen · Adecuación de locales y oficinas",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[208px] items-start justify-center p-[20px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "f953c33a3a4ae8d9.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "7:260": {
+      "name": "IMAGEN 04 · Detalle técnico · revisión de planos",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[214px] items-start justify-center p-[20px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "989e8c3151cb1b29.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "7:264": {
+      "name": "IMAGEN 05 · Personas del equipo · retrato natural",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[214px] items-start justify-center p-[20px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "a40dc2a929bc9403.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "7:268": {
+      "name": "IMAGEN 06 · Herramientas y equipos propios",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[214px] items-start justify-center p-[20px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "e70d94a35e9b10e9.png",
+          "class": "absolute h-[213.08%] left-0 max-w-none top-[-112.86%] w-full"
+        }
+      ]
+    },
+    "7:282": {
+      "name": "Imagen secundaria · Planificación y coordinación",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[96px] items-start justify-center p-[20px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "a0e9217931aebe32.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    }
+  },
+  "129:2437": {
+    "I228:2220;145:2190": {
+      "name": "Miniatura · LOCALES Y OFICINAS",
+      "tag": "div",
+      "text": "",
+      "class": "h-[213.75px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "d4856a00ee5612a8.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "I228:2229;145:2190": {
+      "name": "Miniatura · REFORMAS INTEGRALES",
+      "tag": "div",
+      "text": "",
+      "class": "h-[213.75px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "74c8b5d75241cf4b.png",
+          "class": "absolute h-[133.34%] left-0 max-w-none top-[0.04%] w-full"
+        }
+      ]
+    },
+    "I228:2238;145:2190": {
+      "name": "Miniatura · MANTENIMIENTO",
+      "tag": "div",
+      "text": "",
+      "class": "h-[213.75px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "ecfb28b92930b086.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "129:2570": {
+      "name": "",
+      "tag": "p",
+      "text": "Guías para preparar una intervención, conocer cómo se ejecutan los trabajos y cuidar tu inmueble en Mallorca.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-ink,#1f232b)] w-[848px]",
+      "children": [],
+      "images": []
+    },
+    "129:2569": {
+      "name": "",
+      "tag": "div",
+      "text": "Artículos sobre reformas\ny mantenimiento.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[82px] text-[color:var(--bw-navy,#28306e)] w-[1312px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    }
+  },
+  "129:2463": {
+    "I228:2271;145:2190": {
+      "name": "Miniatura · LOCALES Y OFICINAS",
+      "tag": "div",
+      "text": "",
+      "class": "h-[213.75px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "d4856a00ee5612a8.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "I228:2280;145:2190": {
+      "name": "Miniatura · REFORMAS INTEGRALES",
+      "tag": "div",
+      "text": "",
+      "class": "h-[213.75px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "74c8b5d75241cf4b.png",
+          "class": "absolute h-[133.34%] left-0 max-w-none top-[0.04%] w-full"
+        }
+      ]
+    },
+    "I228:2289;145:2190": {
+      "name": "Miniatura · MANTENIMIENTO",
+      "tag": "div",
+      "text": "",
+      "class": "h-[213.75px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "5afff9f8584c941c.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    }
+  },
+  "7:328": {
+    "7:354": {
+      "name": "",
+      "tag": "p",
+      "text": "Reformas y mantenimiento de viviendas, villas, hoteles y espacios de negocio en Mallorca. Consulta el alcance de cada servicio.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-ink,#1f232b)] w-full",
+      "children": [],
+      "images": []
+    },
+    "7:351": {
+      "name": "",
+      "tag": "div",
+      "text": "Servicios para tu inmueble\nen Mallorca.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[82px] text-[color:var(--bw-navy,#28306e)] w-[1312px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "205:2263": {
+      "name": "",
+      "tag": "div",
+      "text": "Distribución y albañilería\nCoordinación de instalaciones\nPavimentos, revestimientos y pintura",
+      "class": "font-['Figtree:Regular'] font-normal leading-[0] min-w-full relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[min-content]",
+      "children": [
+        null,
+        null,
+        null
+      ],
+      "images": []
+    },
+    "205:2226": {
+      "name": "Imagen · Reformas de viviendas y villas",
+      "tag": "div",
+      "text": "",
+      "class": "border-[0.233px] border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[240px] items-start justify-center p-[4.667px] relative shrink-0 w-[300px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "74c8b5d75241cf4b.png",
+          "class": "absolute h-[133.34%] left-0 max-w-none top-[0.04%] w-full"
+        }
+      ]
+    },
+    "205:2228": {
+      "name": "",
+      "tag": "p",
+      "text": "Reformas de viviendas y villas",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.15] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-full",
+      "children": [],
+      "images": []
+    },
+    "205:2229": {
+      "name": "",
+      "tag": "p",
+      "text": "Reformas integrales para renovar la distribución, las instalaciones y los acabados de viviendas y villas.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-full",
+      "children": [],
+      "images": []
+    },
+    "205:2266": {
+      "name": "",
+      "tag": "div",
+      "text": "Revisiones y detección de necesidades\nReparaciones y conservación de acabados\nActuaciones puntuales o periódicas",
+      "class": "font-['Figtree:Regular'] font-normal leading-[0] min-w-full relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[min-content]",
+      "children": [
+        null,
+        null,
+        null
+      ],
+      "images": []
+    },
+    "205:2235": {
+      "name": "Imagen · Mantenimiento de propiedades",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[240px] items-start justify-center p-[20px] relative shrink-0 w-[300px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "ecfb28b92930b086.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "205:2237": {
+      "name": "",
+      "tag": "p",
+      "text": "Mantenimiento de propiedades",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.15] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-full",
+      "children": [],
+      "images": []
+    },
+    "205:2238": {
+      "name": "",
+      "tag": "p",
+      "text": "Conservación y reparaciones para atender el desgaste, las incidencias y las necesidades de cada propiedad.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-full",
+      "children": [],
+      "images": []
+    },
+    "205:2269": {
+      "name": "",
+      "tag": "div",
+      "text": "Habitaciones y zonas comunes\nAcabados y reparaciones\nCoordinación de fases y accesos",
+      "class": "font-['Figtree:Regular'] font-normal leading-[0] min-w-full relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[min-content]",
+      "children": [
+        null,
+        null,
+        null
+      ],
+      "images": []
+    },
+    "205:2244": {
+      "name": "Imagen · Renovación de hoteles",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[240px] items-start justify-center p-[20px] relative shrink-0 w-[300px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "bded0cb547afef57.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "205:2246": {
+      "name": "",
+      "tag": "p",
+      "text": "Renovación de hoteles",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[51px] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-full",
+      "children": [],
+      "images": []
+    },
+    "205:2247": {
+      "name": "",
+      "tag": "p",
+      "text": "Renovación de habitaciones y zonas comunes, organizada por fases según el calendario del establecimiento.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-full",
+      "children": [],
+      "images": []
+    },
+    "205:2272": {
+      "name": "",
+      "tag": "div",
+      "text": "Distribución y albañilería\nCoordinación de instalaciones y oficios\nAcabados para locales y oficinas",
+      "class": "font-['Figtree:Regular'] font-normal leading-[0] min-w-full relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[min-content]",
+      "children": [
+        null,
+        null,
+        null
+      ],
+      "images": []
+    },
+    "205:2253": {
+      "name": "Imagen · Adecuación de locales y oficinas",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[240px] items-start justify-center p-[20px] relative shrink-0 w-[300px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "f953c33a3a4ae8d9.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "205:2255": {
+      "name": "",
+      "tag": "p",
+      "text": "Adecuación de locales y oficinas",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[51px] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-full",
+      "children": [],
+      "images": []
+    },
+    "205:2256": {
+      "name": "",
+      "tag": "p",
+      "text": "Adecuación de la distribución, las instalaciones y los acabados a la actividad del negocio y al proyecto definido.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-full",
+      "children": [],
+      "images": []
+    },
+    "7:411": {
+      "name": "",
+      "tag": "div",
+      "text": "Del proyecto\na la ejecución.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:412": {
+      "name": "",
+      "tag": "p",
+      "text": "Si trabajas con arquitecto, interiorista o equipo técnico, concretamos el alcance de la ejecución y la coordinación de los oficios.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:414": {
+      "name": "",
+      "tag": "p",
+      "text": "Proyecto y alcance del trabajo",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:416": {
+      "name": "",
+      "tag": "p",
+      "text": "Calendario, fases y accesos",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:418": {
+      "name": "",
+      "tag": "p",
+      "text": "Oficios, equipo y medios necesarios",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[1.5] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    }
+  },
+  "7:429": {
+    "205:2304": {
+      "name": "Imagen · Reformas de viviendas y villas",
+      "tag": "div",
+      "text": "",
+      "class": "border-[0.233px] border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[208px] items-start justify-center p-[4.667px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "74c8b5d75241cf4b.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "205:2312": {
+      "name": "Imagen · Mantenimiento de propiedades",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[208px] items-start justify-center p-[20px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "5afff9f8584c941c.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "205:2320": {
+      "name": "Imagen · Renovación de hoteles",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[208px] items-start justify-center p-[20px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "bded0cb547afef57.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "205:2328": {
+      "name": "Imagen · Adecuación de locales y oficinas",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[208px] items-start justify-center p-[20px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "f953c33a3a4ae8d9.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    }
+  },
+  "7:522": {
+    "7:552": {
+      "name": "Fotografía · Replanteo robotizado HP SitePrint",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[360px] items-start justify-center p-[20px] relative shrink-0 w-[616px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "83c348979ce898c5.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "7:548": {
+      "name": "",
+      "tag": "p",
+      "text": "Somos Balearic Works, una empresa de reformas y mantenimiento en Mallorca. Aportamos equipo, maquinaria y coordinación para ejecutar los trabajos según el proyecto y el alcance acordados.",
+      "class": "leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-ink,#1f232b)] w-[648px]",
+      "children": [],
+      "images": []
+    },
+    "7:550": {
+      "name": "",
+      "tag": "p",
+      "text": "Hablar con el equipo",
+      "class": "relative shrink-0 w-[246px]",
+      "children": [],
+      "images": []
+    },
+    "7:545": {
+      "name": "",
+      "tag": "div",
+      "text": "Equipo propio.\nCapacidad para ejecutar.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[82px] text-[color:var(--bw-navy,#28306e)] w-[1312px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:566": {
+      "name": "",
+      "tag": "p",
+      "text": "Oficios propios",
+      "class": "leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[346.667px]",
+      "children": [],
+      "images": []
+    },
+    "7:567": {
+      "name": "",
+      "tag": "p",
+      "text": "Equipo propio de albañilería, pintura y acabados para ejecutar las partidas acordadas.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[346.667px]",
+      "children": [],
+      "images": []
+    },
+    "7:573": {
+      "name": "",
+      "tag": "p",
+      "text": "Colaboradores especializados",
+      "class": "leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[346.667px]",
+      "children": [],
+      "images": []
+    },
+    "7:574": {
+      "name": "",
+      "tag": "p",
+      "text": "Electricidad, fontanería y carpintería con profesionales de confianza, según las necesidades de cada intervención.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[346.667px]",
+      "children": [],
+      "images": []
+    },
+    "7:580": {
+      "name": "",
+      "tag": "p",
+      "text": "Coordinación de la ejecución",
+      "class": "leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[346.667px]",
+      "children": [],
+      "images": []
+    },
+    "7:581": {
+      "name": "",
+      "tag": "p",
+      "text": "Organización de fases, accesos y suministros con el responsable del proyecto y la propiedad.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[346.667px]",
+      "children": [],
+      "images": []
+    },
+    "7:558": {
+      "name": "",
+      "tag": "div",
+      "text": "Un equipo de obra.\nOficios coordinados.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:559": {
+      "name": "",
+      "tag": "p",
+      "text": "La ejecución combina oficios propios y colaboradores especializados. Organizamos las responsabilidades y los trabajos con la propiedad y su equipo técnico.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "223:2217": {
+      "name": "Fotografía · Equipo trabajando en cubierta",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[300px] items-start justify-center p-[20px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "a40dc2a929bc9403.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "223:2219": {
+      "name": "Fotografía · Grúa araña en una intervención",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[360px] items-start justify-center p-[20px] relative shrink-0 w-[440px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "e70d94a35e9b10e9.png",
+          "class": "absolute h-[162.96%] left-0 max-w-none top-[-62.99%] w-full"
+        }
+      ]
+    },
+    "223:2222": {
+      "name": "",
+      "tag": "p",
+      "text": "Herramientas y maquinaria propias",
+      "class": "leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[608px]",
+      "children": [],
+      "images": []
+    },
+    "223:2223": {
+      "name": "",
+      "tag": "p",
+      "text": "Material y equipos asignados a cada intervención según el trabajo, los accesos y las condiciones del inmueble.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[608px]",
+      "children": [],
+      "images": []
+    },
+    "223:2225": {
+      "name": "",
+      "tag": "p",
+      "text": "Grúa araña con operario",
+      "class": "leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[608px]",
+      "children": [],
+      "images": []
+    },
+    "223:2226": {
+      "name": "",
+      "tag": "p",
+      "text": "Un medio para apoyar la manipulación de cargas en obra. La viabilidad de uso se estudia según el acceso y la intervención.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[608px]",
+      "children": [],
+      "images": []
+    },
+    "223:2228": {
+      "name": "",
+      "tag": "p",
+      "text": "Replanteo robotizado y nube de puntos",
+      "class": "leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[608px]",
+      "children": [],
+      "images": []
+    },
+    "223:2229": {
+      "name": "",
+      "tag": "p",
+      "text": "HP SitePrint para el replanteo y nube de puntos como apoyo a arquitectos y otros profesionales, según las necesidades del proyecto.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[608px]",
+      "children": [],
+      "images": []
+    },
+    "7:602": {
+      "name": "",
+      "tag": "div",
+      "text": "Medios propios.\nApoyo técnico en obra.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:587": {
+      "name": "",
+      "tag": "div",
+      "text": "Del proyecto\na una ejecución organizada.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:589": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisión del alcance",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:590": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisamos planos, estado del inmueble y condiciones de acceso para concretar las partidas y los medios necesarios. La ejecución parte del proyecto del arquitecto o interiorista, cuando corresponde.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:592": {
+      "name": "",
+      "tag": "p",
+      "text": "Coordinación de los oficios",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:593": {
+      "name": "",
+      "tag": "p",
+      "text": "Ordenamos los trabajos de albañilería, instalaciones y acabados según la planificación acordada y las dependencias entre oficios.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:595": {
+      "name": "",
+      "tag": "p",
+      "text": "Seguimiento y revisión",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:596": {
+      "name": "",
+      "tag": "p",
+      "text": "Compartimos avances por teléfono o WhatsApp, con fotografías cuando sea necesario. Consultamos las decisiones e imprevistos antes de continuar el trabajo afectado y revisamos los remates antes de la entrega.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:623": {
+      "name": "",
+      "tag": "div",
+      "text": "Un trabajo coordinado\ncon cada interlocutor.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:627": {
+      "name": "",
+      "tag": "p",
+      "text": "Propietarios de viviendas y villas",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:628": {
+      "name": "",
+      "tag": "p",
+      "text": "Concretamos el alcance y mantenemos la comunicación durante la intervención, también cuando el propietario se encuentra fuera de Mallorca.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:632": {
+      "name": "",
+      "tag": "p",
+      "text": "Arquitectos e interioristas",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:633": {
+      "name": "",
+      "tag": "p",
+      "text": "Aportamos ejecución, medios y coordinación de gremios según el proyecto. Las decisiones de diseño y la dirección facultativa corresponden a los técnicos responsables.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:637": {
+      "name": "",
+      "tag": "p",
+      "text": "Constructoras, promotores y gestores",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:638": {
+      "name": "",
+      "tag": "p",
+      "text": "Coordinamos las partidas contratadas, los accesos y los medios con la planificación general de la obra o las necesidades de la propiedad.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "223:2237": {
+      "name": "",
+      "tag": "p",
+      "text": "Cuéntanos qué necesitas ejecutar o mantener en Mallorca. Revisaremos contigo el alcance y el siguiente paso.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[32px] min-w-full relative shrink-0 text-[23px] text-[color:var(--bw-paper,#f8f8f4)] w-[min-content]",
+      "children": [],
+      "images": []
+    }
+  },
+  "7:654": {
+    "7:676": {
+      "name": "Fotografía · Replanteo robotizado HP SitePrint",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[228px] items-start justify-center p-[20px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "83c348979ce898c5.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "223:2252": {
+      "name": "Fotografía · Equipo trabajando en cubierta",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[214px] items-start justify-center p-[20px] relative shrink-0 w-full",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "a40dc2a929bc9403.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "223:2254": {
+      "name": "Fotografía · Grúa araña en una intervención",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[256px] items-start justify-center p-[20px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "e70d94a35e9b10e9.png",
+          "class": "absolute h-[178.12%] left-0 max-w-none top-[-78.09%] w-full"
+        }
+      ]
+    }
+  },
+  "7:778": {
+    "166:2307": {
+      "name": "",
+      "tag": "p",
+      "text": "Las fotografías y los planos puedes enviarlos por WhatsApp o por correo cuando te respondamos.",
+      "class": "leading-[22px] relative shrink-0 text-[15px] text-[color:var(--bw-muted,#565b67)] w-[328px]",
+      "children": [],
+      "images": []
+    },
+    "7:802": {
+      "name": "",
+      "tag": "p",
+      "text": "Cuéntanos qué quieres reformar o mantener y en qué municipio de Mallorca está el inmueble.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[20px] text-[color:var(--bw-ink,#1f232b)] w-full",
+      "children": [],
+      "images": []
+    },
+    "196:2359": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisamos tu solicitud",
+      "class": "font-['Figtree:Regular'] font-normal leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[341.333px]",
+      "children": [],
+      "images": []
+    },
+    "196:2360": {
+      "name": "",
+      "tag": "p",
+      "text": "Comprobamos la información del inmueble y el trabajo que necesitas.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[341.333px]",
+      "children": [],
+      "images": []
+    },
+    "196:2363": {
+      "name": "",
+      "tag": "p",
+      "text": "Aclaramos los detalles",
+      "class": "font-['Figtree:Regular'] font-normal leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[341.333px]",
+      "children": [],
+      "images": []
+    },
+    "196:2364": {
+      "name": "",
+      "tag": "p",
+      "text": "Te contactamos por la vía que nos hayas facilitado.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[341.333px]",
+      "children": [],
+      "images": []
+    },
+    "196:2367": {
+      "name": "",
+      "tag": "p",
+      "text": "Definimos el siguiente paso",
+      "class": "font-['Figtree:Regular'] font-normal leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[341.333px]",
+      "children": [],
+      "images": []
+    },
+    "196:2368": {
+      "name": "",
+      "tag": "p",
+      "text": "Valoramos si hace falta una visita antes de concretar el alcance y el presupuesto.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[341.333px]",
+      "children": [],
+      "images": []
+    }
+  },
+  "7:1068": {
+    "7:1091": {
+      "name": "",
+      "tag": "div",
+      "text": "Reformas de viviendas\ny villas en Mallorca.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[82px] text-[color:var(--bw-navy,#28306e)] w-[1312px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:1094": {
+      "name": "",
+      "tag": "p",
+      "text": "Reformas integrales para renovar la distribución, las instalaciones y los acabados de tu vivienda. Concretamos cada intervención según el estado del inmueble y tus necesidades.",
+      "class": "leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-ink,#1f232b)] w-[648px]",
+      "children": [],
+      "images": []
+    },
+    "7:1098": {
+      "name": "Fotografía · Reformas de viviendas y villas · Imagen aprobada",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[360px] items-start justify-center p-[20px] relative shrink-0 w-[616px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "74c8b5d75241cf4b.png",
+          "class": "absolute h-[133.34%] left-0 max-w-none top-[0.04%] w-full"
+        }
+      ]
+    },
+    "7:1096": {
+      "name": "",
+      "tag": "p",
+      "text": "Solicitar mi reforma",
+      "class": "relative shrink-0 w-[246px]",
+      "children": [],
+      "images": []
+    },
+    "7:1104": {
+      "name": "",
+      "tag": "div",
+      "text": "Qué incluye\neste servicio.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:1106": {
+      "name": "",
+      "tag": "p",
+      "text": "Distribución y albañilería",
+      "class": "leading-[34px] relative shrink-0 text-[28px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2220": {
+      "name": "",
+      "tag": "p",
+      "text": "Demoliciones, tabiquería y trabajos de albañilería según el alcance acordado.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1108": {
+      "name": "",
+      "tag": "p",
+      "text": "Coordinación de instalaciones",
+      "class": "leading-[34px] relative shrink-0 text-[28px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2222": {
+      "name": "",
+      "tag": "p",
+      "text": "Coordinación de los oficios que intervienen en la renovación de las instalaciones.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1110": {
+      "name": "",
+      "tag": "p",
+      "text": "Acabados y espacios interiores",
+      "class": "leading-[34px] relative shrink-0 text-[28px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2224": {
+      "name": "",
+      "tag": "p",
+      "text": "Pavimentos, revestimientos y pintura, con baños y cocinas dentro de la reforma.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1111": {
+      "name": "",
+      "tag": "p",
+      "text": "El alcance depende del estado de la vivienda. Acordamos las estancias, los trabajos incluidos y los materiales antes de ejecutar.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1123": {
+      "name": "",
+      "tag": "p",
+      "text": "Escuchar y definir",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:1124": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisar el estado de la vivienda y las estancias que quieres renovar.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:1128": {
+      "name": "",
+      "tag": "p",
+      "text": "Valorar y planificar",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:1129": {
+      "name": "",
+      "tag": "p",
+      "text": "Definir partidas, materiales y orden de los trabajos.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:1133": {
+      "name": "",
+      "tag": "p",
+      "text": "Ejecutar y coordinar",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:1134": {
+      "name": "",
+      "tag": "p",
+      "text": "Coordinar albañilería, instalaciones y acabados por fases.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:1138": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisar y entregar",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:1139": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisar los trabajos y los detalles pendientes de entrega.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:1154": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Cuánto cuesta una reforma integral?",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1155": {
+      "name": "",
+      "tag": "p",
+      "text": "Depende de la superficie, el estado de las instalaciones, los cambios de distribución y los acabados. El presupuesto debe detallar partidas, materiales y exclusiones.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1157": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Qué condiciona el plazo de la reforma?",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1158": {
+      "name": "",
+      "tag": "p",
+      "text": "El alcance, los suministros y los permisos que correspondan. También influye si la vivienda permanece ocupada. La planificación debe contemplar estos condicionantes.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2226": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Qué necesitáis para valorar mi reforma?",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2227": {
+      "name": "",
+      "tag": "p",
+      "text": "Para valorar tu reforma, indica el municipio, la superficie aproximada y las estancias que quieres renovar. Añade planos, fotos y si la vivienda estará ocupada.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2235": {
+      "name": "",
+      "tag": "p",
+      "text": "Cuéntanos qué quieres renovar y en qué municipio de Mallorca está la vivienda.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[32px] min-w-full relative shrink-0 text-[23px] text-[color:var(--bw-paper,#f8f8f4)] w-[min-content]",
+      "children": [],
+      "images": []
+    }
+  },
+  "7:1169": {
+    "7:1191": {
+      "name": "Fotografía · Reformas de viviendas y villas · Imagen aprobada",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[228px] items-start justify-center p-[20px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "74c8b5d75241cf4b.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    }
+  },
+  "7:1262": {
+    "7:1285": {
+      "name": "",
+      "tag": "div",
+      "text": "Mantenimiento de\npropiedades en Mallorca.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[82px] text-[color:var(--bw-navy,#28306e)] w-[1312px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:1288": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisiones, conservación y reparaciones para viviendas y villas en Mallorca. Diferenciamos las actuaciones puntuales del mantenimiento periódico según el uso y el estado de la propiedad.",
+      "class": "leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-ink,#1f232b)] w-[648px]",
+      "children": [],
+      "images": []
+    },
+    "7:1292": {
+      "name": "Fotografía · Mantenimiento de propiedades · Imagen aprobada",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[360px] items-start justify-center p-[20px] relative shrink-0 w-[616px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "ecfb28b92930b086.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "7:1290": {
+      "name": "",
+      "tag": "p",
+      "text": "Consultar mantenimiento",
+      "class": "relative shrink-0 w-[246px]",
+      "children": [],
+      "images": []
+    },
+    "7:1298": {
+      "name": "",
+      "tag": "div",
+      "text": "Qué incluye\neste servicio.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:1300": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisiones y necesidades",
+      "class": "leading-[34px] relative shrink-0 text-[28px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2286": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisión del estado de la propiedad para identificar desgaste e incidencias.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1302": {
+      "name": "",
+      "tag": "p",
+      "text": "Conservación del inmueble",
+      "class": "leading-[34px] relative shrink-0 text-[28px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2288": {
+      "name": "",
+      "tag": "p",
+      "text": "Actuaciones preventivas y conservación de acabados con una frecuencia acordada.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1304": {
+      "name": "",
+      "tag": "p",
+      "text": "Reparaciones puntuales",
+      "class": "leading-[34px] relative shrink-0 text-[28px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2290": {
+      "name": "",
+      "tag": "p",
+      "text": "Organización de las reparaciones y de los oficios necesarios para cada incidencia.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1305": {
+      "name": "",
+      "tag": "p",
+      "text": "Diferenciamos las revisiones previstas de las reparaciones puntuales. El alcance y la frecuencia se acuerdan según la propiedad.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1315": {
+      "name": "",
+      "tag": "p",
+      "text": "Escuchar y definir",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:1316": {
+      "name": "",
+      "tag": "p",
+      "text": "Identificar el estado de la propiedad y las incidencias.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:1320": {
+      "name": "",
+      "tag": "p",
+      "text": "Valorar y planificar",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:1321": {
+      "name": "",
+      "tag": "p",
+      "text": "Priorizar reparaciones y acordar las revisiones necesarias.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:1325": {
+      "name": "",
+      "tag": "p",
+      "text": "Ejecutar y coordinar",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:1326": {
+      "name": "",
+      "tag": "p",
+      "text": "Organizar el acceso y ejecutar las actuaciones acordadas.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:1330": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisar y entregar",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:1331": {
+      "name": "",
+      "tag": "p",
+      "text": "Comprobar lo realizado y señalar necesidades pendientes.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:1346": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Qué periodicidad necesita el mantenimiento?",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1347": {
+      "name": "",
+      "tag": "p",
+      "text": "Depende del uso de la propiedad, su exposición y el estado de sus instalaciones. Las revisiones se definen según las necesidades detectadas, sin una frecuencia única.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1349": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Incluye la gestión de la propiedad?",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1350": {
+      "name": "",
+      "tag": "p",
+      "text": "Esta página se centra en la conservación técnica del inmueble. La gestión de alquileres, reservas o comercialización no forma parte del servicio descrito.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2292": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Qué información necesitáis de la propiedad?",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2293": {
+      "name": "",
+      "tag": "p",
+      "text": "Indica el municipio, el tipo de propiedad y su uso habitual o estacional. Describe las incidencias, las instalaciones afectadas y las condiciones de acceso.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2301": {
+      "name": "",
+      "tag": "p",
+      "text": "Cuéntanos qué propiedad necesitas mantener y qué incidencias quieres atender.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[32px] min-w-full relative shrink-0 text-[23px] text-[color:var(--bw-paper,#f8f8f4)] w-[min-content]",
+      "children": [],
+      "images": []
+    }
+  },
+  "7:1361": {
+    "7:1383": {
+      "name": "Fotografía · Mantenimiento de propiedades · Imagen aprobada",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[228px] items-start justify-center p-[20px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "5afff9f8584c941c.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    }
+  },
+  "7:1833": {
+    "7:1856": {
+      "name": "",
+      "tag": "div",
+      "text": "Renovación de hoteles\nen Mallorca.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[82px] text-[color:var(--bw-navy,#28306e)] w-[1312px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:1859": {
+      "name": "",
+      "tag": "p",
+      "text": "Renovación de habitaciones y zonas comunes, organizada por fases según el calendario del establecimiento. Coordinamos los trabajos con la propiedad y su equipo técnico.",
+      "class": "leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-ink,#1f232b)] w-[648px]",
+      "children": [],
+      "images": []
+    },
+    "7:1863": {
+      "name": "Fotografía · Renovación de hoteles · Imagen aprobada",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[360px] items-start justify-center p-[20px] relative shrink-0 w-[616px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "bded0cb547afef57.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "7:1861": {
+      "name": "",
+      "tag": "p",
+      "text": "Consultar actuación en hotel",
+      "class": "relative shrink-0 w-[246px]",
+      "children": [],
+      "images": []
+    },
+    "7:1869": {
+      "name": "",
+      "tag": "div",
+      "text": "Qué incluye\neste servicio.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:1871": {
+      "name": "",
+      "tag": "p",
+      "text": "Habitaciones y zonas comunes",
+      "class": "leading-[34px] relative shrink-0 text-[28px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2352": {
+      "name": "",
+      "tag": "p",
+      "text": "Intervenciones en las zonas acordadas según sus necesidades de renovación.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1873": {
+      "name": "",
+      "tag": "p",
+      "text": "Acabados y reparaciones",
+      "class": "leading-[34px] relative shrink-0 text-[28px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2354": {
+      "name": "",
+      "tag": "p",
+      "text": "Trabajos de albañilería, revestimientos y pintura dentro del alcance definido.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1875": {
+      "name": "",
+      "tag": "p",
+      "text": "Fases, accesos y coordinación",
+      "class": "leading-[34px] relative shrink-0 text-[28px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2356": {
+      "name": "",
+      "tag": "p",
+      "text": "Planificación de oficios, suministros y accesos según la actividad del hotel.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1876": {
+      "name": "",
+      "tag": "p",
+      "text": "El alcance se concreta con la propiedad y los responsables técnicos. Identificamos accesos, zonas afectadas y restricciones antes de planificar.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1886": {
+      "name": "",
+      "tag": "p",
+      "text": "Escuchar y definir",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:1887": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisar zonas, necesidades y calendario del establecimiento.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:1891": {
+      "name": "",
+      "tag": "p",
+      "text": "Valorar y planificar",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:1892": {
+      "name": "",
+      "tag": "p",
+      "text": "Definir fases, accesos y trabajos con los responsables técnicos.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:1896": {
+      "name": "",
+      "tag": "p",
+      "text": "Ejecutar y coordinar",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:1897": {
+      "name": "",
+      "tag": "p",
+      "text": "Coordinar oficios y suministros según las zonas acordadas.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:1901": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisar y entregar",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:1902": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisar cada fase antes de su entrega al establecimiento.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:1917": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Se puede intervenir con el hotel abierto?",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1918": {
+      "name": "",
+      "tag": "p",
+      "text": "Debe valorarse según el tipo de trabajo y su impacto en huéspedes y personal. Las fases, los horarios y la separación de zonas se estudian antes de acordar la ejecución.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1920": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Cómo se organiza la reforma por fases?",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:1921": {
+      "name": "",
+      "tag": "p",
+      "text": "Se definen zonas, tareas, suministros y fechas con el establecimiento. La planificación debe contemplar las dependencias entre oficios y las restricciones operativas.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2358": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Qué necesitáis para estudiar la intervención?",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2359": {
+      "name": "",
+      "tag": "p",
+      "text": "Indica el municipio, las zonas a intervenir y las fechas disponibles. Comparte planos, necesidades de mantenimiento y restricciones de acceso o actividad.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2367": {
+      "name": "",
+      "tag": "p",
+      "text": "Indica las zonas del hotel que quieres renovar y el periodo previsto de intervención.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[32px] min-w-full relative shrink-0 text-[23px] text-[color:var(--bw-paper,#f8f8f4)] w-[min-content]",
+      "children": [],
+      "images": []
+    }
+  },
+  "7:1932": {
+    "7:1954": {
+      "name": "Fotografía · Renovación de hoteles · Imagen aprobada",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[228px] items-start justify-center p-[20px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "bded0cb547afef57.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    }
+  },
+  "7:2023": {
+    "7:2046": {
+      "name": "",
+      "tag": "div",
+      "text": "Adecuación de locales\ny oficinas en Mallorca.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[82px] text-[color:var(--bw-navy,#28306e)] w-[1312px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:2049": {
+      "name": "",
+      "tag": "p",
+      "text": "Adecuamos la distribución, las instalaciones y los acabados al uso del espacio y al proyecto definido. Coordinamos la ejecución con los técnicos y responsables de tu negocio.",
+      "class": "leading-[32px] relative shrink-0 text-[23px] text-[color:var(--bw-ink,#1f232b)] w-[648px]",
+      "children": [],
+      "images": []
+    },
+    "7:2053": {
+      "name": "Fotografía · Adecuación de locales y oficinas · Imagen aprobada",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[360px] items-start justify-center p-[20px] relative shrink-0 w-[616px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "f953c33a3a4ae8d9.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "7:2051": {
+      "name": "",
+      "tag": "p",
+      "text": "Consultar reforma del local",
+      "class": "relative shrink-0 w-[246px]",
+      "children": [],
+      "images": []
+    },
+    "7:2059": {
+      "name": "",
+      "tag": "div",
+      "text": "Qué incluye\neste servicio.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[0] relative shrink-0 text-[44px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [
+        null,
+        null
+      ],
+      "images": []
+    },
+    "7:2061": {
+      "name": "",
+      "tag": "p",
+      "text": "Distribución y albañilería",
+      "class": "leading-[34px] relative shrink-0 text-[28px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2418": {
+      "name": "",
+      "tag": "p",
+      "text": "Adecuación de las zonas de trabajo, atención y circulación previstas en el proyecto.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:2063": {
+      "name": "",
+      "tag": "p",
+      "text": "Instalaciones y oficios",
+      "class": "leading-[34px] relative shrink-0 text-[28px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2420": {
+      "name": "",
+      "tag": "p",
+      "text": "Coordinación de las intervenciones necesarias según los requisitos técnicos del espacio.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:2065": {
+      "name": "",
+      "tag": "p",
+      "text": "Acabados para tu actividad",
+      "class": "leading-[34px] relative shrink-0 text-[28px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2422": {
+      "name": "",
+      "tag": "p",
+      "text": "Pavimentos, revestimientos y pintura para completar la adecuación del local u oficina.",
+      "class": "leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:2066": {
+      "name": "",
+      "tag": "p",
+      "text": "El uso previsto y los requisitos técnicos condicionan la reforma. El proyecto y los permisos que correspondan deben definirse antes de iniciar los trabajos.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:2076": {
+      "name": "",
+      "tag": "p",
+      "text": "Escuchar y definir",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:2077": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisar el local y las necesidades de la actividad.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:2081": {
+      "name": "",
+      "tag": "p",
+      "text": "Valorar y planificar",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:2082": {
+      "name": "",
+      "tag": "p",
+      "text": "Definir zonas, instalaciones y condicionantes técnicos.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:2086": {
+      "name": "",
+      "tag": "p",
+      "text": "Ejecutar y coordinar",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:2087": {
+      "name": "",
+      "tag": "p",
+      "text": "Coordinar los trabajos con los accesos y horarios acordados.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:2091": {
+      "name": "",
+      "tag": "p",
+      "text": "Revisar y entregar",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-navy,#28306e)] w-[280px]",
+      "children": [],
+      "images": []
+    },
+    "7:2092": {
+      "name": "",
+      "tag": "p",
+      "text": "Comprobar las partidas y los remates de la intervención.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[728px]",
+      "children": [],
+      "images": []
+    },
+    "7:2107": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Se puede reformar sin cerrar el negocio?",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:2108": {
+      "name": "",
+      "tag": "p",
+      "text": "Depende del alcance y de las condiciones del local. Hay que valorar seguridad, accesos, ruido y separación de zonas antes de plantear trabajos por fases.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:2110": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Qué hay que revisar antes de reformar?",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "7:2111": {
+      "name": "",
+      "tag": "p",
+      "text": "El uso previsto, las instalaciones existentes y los requisitos aplicables a la actividad. Los trámites y la documentación necesaria se concretan con los técnicos que correspondan.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2424": {
+      "name": "",
+      "tag": "p",
+      "text": "¿Qué necesitáis para valorar la adecuación?",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[30px] relative shrink-0 text-[23px] text-[color:var(--bw-navy,#28306e)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2425": {
+      "name": "",
+      "tag": "p",
+      "text": "Indica el municipio, la actividad y la superficie del local. Añade planos, estado de las instalaciones y si el negocio seguirá abierto durante la intervención.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[27px] relative shrink-0 text-[18px] text-[color:var(--bw-ink,#1f232b)] w-[1088px]",
+      "children": [],
+      "images": []
+    },
+    "220:2433": {
+      "name": "",
+      "tag": "p",
+      "text": "Cuéntanos qué actividad tendrá el espacio y qué necesitas adaptar.",
+      "class": "font-['Figtree:Regular'] font-normal leading-[32px] min-w-full relative shrink-0 text-[23px] text-[color:var(--bw-paper,#f8f8f4)] w-[min-content]",
+      "children": [],
+      "images": []
+    }
+  },
+  "7:2122": {
+    "7:2144": {
+      "name": "Fotografía · Adecuación de locales y oficinas · Imagen aprobada",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[228px] items-start justify-center p-[20px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "f953c33a3a4ae8d9.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    }
+  },
+  "129:2523": {
+    "137:2234": {
+      "name": "Portada · Local terminado",
+      "tag": "div",
+      "text": "",
+      "class": "h-[440px] relative shrink-0 w-[1312px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "d4856a00ee5612a8.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "137:2235": {
+      "name": "",
+      "tag": "p",
+      "text": "Espacio terminado mostrado en la publicación de Balearic Works sobre locales y oficinas.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[21px] relative shrink-0 text-[14px] text-[color:var(--bw-muted,#565b67)] w-[1312px]",
+      "children": [],
+      "images": []
+    },
+    "137:2239": {
+      "name": "Antes",
+      "tag": "div",
+      "text": "",
+      "class": "h-[270px] relative shrink-0 w-[360px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "f953c33a3a4ae8d9.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "137:2243": {
+      "name": "Después",
+      "tag": "div",
+      "text": "",
+      "class": "h-[270px] relative shrink-0 w-[360px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "d4856a00ee5612a8.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    }
+  },
+  "129:2549": {
+    "137:2246": {
+      "name": "Portada · Local terminado",
+      "tag": "div",
+      "text": "",
+      "class": "h-[228px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "d4856a00ee5612a8.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "137:2251": {
+      "name": "Antes",
+      "tag": "div",
+      "text": "",
+      "class": "h-[256.5px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "f953c33a3a4ae8d9.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    },
+    "137:2255": {
+      "name": "Después",
+      "tag": "div",
+      "text": "",
+      "class": "h-[256.5px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "d4856a00ee5612a8.png",
+          "class": "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
+        }
+      ]
+    }
+  },
+  "129:2480": {
+    "229:2205": {
+      "name": "Portada · Ejecución de una reforma",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[440px] items-start justify-center p-[20px] relative shrink-0 w-[1312px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "74c8b5d75241cf4b.png",
+          "class": "absolute h-[133.34%] left-0 max-w-none top-[0.04%] w-full"
+        }
+      ]
+    },
+    "137:2216": {
+      "name": "",
+      "tag": "p",
+      "text": "Trabajos de ejecución: albañilería, estructura y acabados dentro del alcance de una reforma.",
+      "class": "[word-break:break-word] font-['Figtree:Regular'] font-normal leading-[21px] relative shrink-0 text-[14px] text-[color:var(--bw-muted,#565b67)] w-[1312px]",
+      "children": [],
+      "images": []
+    }
+  },
+  "129:2506": {
+    "229:2207": {
+      "name": "Portada · Ejecución de una reforma",
+      "tag": "div",
+      "text": "",
+      "class": "border border-[var(--bw-line,#bfc2c6)] border-solid content-stretch flex flex-col h-[228px] items-start justify-center p-[20px] relative shrink-0 w-[342px]",
+      "children": [
+        null
+      ],
+      "images": [
+        {
+          "file": "74c8b5d75241cf4b.png",
+          "class": "absolute h-[133.34%] left-0 max-w-none top-[0.04%] w-full"
+        }
+      ]
+    }
+  }
+}
