@@ -68,6 +68,11 @@
       if (phone.value.trim() && phone.value.replace(/\D/g, '').length < 9) fail(phone, 'Revisa el teléfono: debe tener al menos 9 cifras.');
       if (email.value.trim() && !email.validity.valid) fail(email, 'Revisa el correo electrónico.');
       if (!form.elements.privacidad.checked) fail(form.elements.privacidad, 'Debes aceptar la política de privacidad.');
+      const captcha = form.querySelector('textarea[name="h-captcha-response"]');
+      if (!preview && (!captcha || !captcha.value.trim())) {
+        const captchaBox = form.querySelector('.h-captcha');
+        fail(captchaBox || submit, 'Completa la verificación de seguridad antes de enviar la consulta.');
+      }
       status.hidden = false;
       status.classList.toggle('is-error', Boolean(first));
       status.setAttribute('role', first ? 'alert' : 'status');
@@ -127,3 +132,4 @@
     button.addEventListener('click', () => alert('Esta web no carga analítica ni cookies opcionales.'));
   });
 })();
+
